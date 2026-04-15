@@ -1,0 +1,1935 @@
+﻿Slide,Name,Name in Arabic,Product,Keywords_EN,Keywords_AR,Steps,,,
+1,Current State Assessment,تقييم الوضع الحالي,Targeted Operating Model,"current state, assessment, baseline, analysis, diagnosis","الوضع الحالي, تقييم, تحليل, تشخيص, خط الأساس","Define scope  
+Collect data  
+Analyze current performance 
+ Identify gaps  
+Document baseline",,,
+2,Data Collection and Analysis,جمع وتحليل البيانات ,Targeted Operating Model,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+3,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Targeted Operating Model,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+4,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Targeted Operating Model,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+5,Operating Model Maturity Assessment Tool,أداة قياس مستوى نضج النموذج التشغيلي ,Targeted Operating Model,"maturity, assessment",نضج النموذج,"Assess  
+Score  
+Identify gaps  
+Recommend",,,
+6,Workshop Management ,إدارة ورش العمل ,Targeted Operating Model,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+7,Master Plan Tool,أداة الخطة الرئيسية ,Targeted Operating Model,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+8,Business Process Maturity Assessment Tool,أداة دراسة وتقييم نضج إجراءات العمل ,Targeted Operating Model,"process maturity, assessment, capability, benchmarking, evaluation","نضج العمليات, تقييم, القدرات, المقارنة المعيارية, تحليل","Define maturity criteria  
+Assess current processes  
+Score maturity level  
+Identify gaps  
+Recommend improvements",,,
+9,Building Operating Model Components,بناء عناصر النموذج التشغيلي,Targeted Operating Model,"operating model, organization design, structure, processes, governance","نموذج تشغيلي, تصميم المنظمة, الهيكلة, العمليات, الحوكمة","Define components  
+Design structure  
+Define processes  
+Assign roles  
+Align governance",,,
+10,Strategic and Leadership Guidance System SDDS,منظومة التوجيه الاستراتيجي والقيادي,Targeted Operating Model,"SDDS, strategic guidance, leadership alignment, governance, decision support","التوجيه الاستراتيجي, القيادة, المواءمة, الحوكمة, دعم القرار","Define strategic priorities  
+Align leadership  
+Establish guidance mechanisms  
+Communicate direction  
+Monitor execution",,,
+11,Optimal Workforce Assessment for Operations,دراسة القوى العاملة الأمثل للعمليات ,Targeted Operating Model,"workforce assessment, staffing, capacity planning, operations, FTE","تقييم القوى العاملة, التوظيف, تخطيط السعة, العمليات, FTE","Analyze workload  
+Assess current staffing  
+Calculate optimal workforce 
+ Identify gaps  
+Recommend adjustments",,,
+12,Business Process Improvement,تطوير إجراءات العمل ,Targeted Operating Model,"process improvement, efficiency, optimization, workflow, performance","تحسين العمليات, الكفاءة, تحسين الأداء, سير العمل, تطوير الإجراءات","Analyze current process 
+ Identify inefficiencies  
+Redesign process 
+ Implement improvements  
+Monitor performance",,,
+13,Process Mapping,رسم العمليات ,Targeted Operating Model,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+14,Delegation of Authority Matrix Development,تطويرمصفوفة الصلاحيات ,Targeted Operating Model,"delegation of authority, approval matrix, decision rights, governance, authorization","تفويض الصلاحيات, مصفوفة الصلاحيات, صلاحيات القرار, الحوكمة, الاعتماد","Identify decisions  
+Define authority levels  
+Assign approval roles  
+Build matrix 
+ Validate and implement",,,
+15,Business Procedures Structuring,تطويرهيكلية اجراءات العمل ,Targeted Operating Model,"procedures, process structuring, workflow, standardization, documentation","إجراءات العمل, هيكلة الإجراءات, سير العمل, التوحيد, التوثيق","Identify procedures  
+Structure steps  
+Define workflow  
+Assign ownership  
+Document procedures",,,
+16,Prioritizing Procedure Implementation,تحديد الأولويات في تنفيذ الاجراءات ,Targeted Operating Model,"prioritization, procedures","تحديد الأولويات, الإجراءات","Identify procedures  
+Rank 
+ Implement 
+ Track",,,
+17,Project Waves,الموجات للمشاريع ,Targeted Operating Model,"project waves, phased implementation, rollout, sequencing, roadmap","موجات المشاريع, التنفيذ المرحلي, الإطلاق التدريجي, التسلسل, خارطة الطريق","Define phases 
+Group initiatives into waves 
+Sequence implementation  
+Execute each wave  
+Monitor progress",,,
+18,Process Optimization,تحسين إجراءات العمل ,Targeted Operating Model,"process optimization, efficiency, workflow improvement, cost reduction, performance","تحسين العمليات, الكفاءة, تطوير سير العمل, خفض التكاليف, الأداء","Analyze current process 
+ Identify inefficiencies  
+Redesign workflow 
+ Implement improvements  
+Monitor results",,,
+19,Policy Development, بناء السياسات,Targeted Operating Model,"policy, governance",السياسات,"Draft  
+Review  
+Approve  
+Implement",,,
+20,Steps to Build Operational KPIs Library,خطوات بناء مكتبة مؤشرات الأداء التشغيلية ,Targeted Operating Model,"KPI library, operational KPIs, metrics, performance management, standardization","مكتبة مؤشرات الأداء, مؤشرات تشغيلية, القياس, إدارة الأداء, التوحيد","Identify operational areas  
+Define KPIs 
+Standardize definitions  
+Assign owners  
+Build and maintain KPI library",,,
+21,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Targeted Operating Model,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+22,Governance Requirements Model,نموذج متطلبات الحوكمة ,Targeted Operating Model,"governance, requirements, compliance","الحوكمة, المتطلبات","Define requirement
+ Align
+Implement
+Monitor",,,
+23,Operational Governance Model,نموذج الحوكمة التشغيلية ,Targeted Operating Model,"governance, operations",الحوكمة التشغيلية,"Define structure  
+Assign roles  
+Define decisions",,,
+24,Governance Operating Model,نموذج تشغيل الحوكمة ,Targeted Operating Model,"governance, operating model, decision rights, structure, accountability","الحوكمة, نموذج التشغيل, صلاحيات القرار, الهيكلة, المساءلة","Define governance structure  
+Assign decision rights  
+Establish committees  
+Define processes  
+Monitor effectiveness",,,
+25,Escalation Mechanism,اليه التصعيد,Targeted Operating Model,"escalation, issue management","تصعيد, إدارة المشكلات","Identify issue
+Escalate 
+Resolve
+ Track",,,
+26,Operating Model Activation,تفعيل النموذج التشغيلي ,Targeted Operating Model,"operating model, activation, implementation, rollout, execution","النموذج التشغيلي, التفعيل, التنفيذ, الإطلاق, التطبيق","Define activation plan 
+ Align stakeholders  
+Implement model components  
+Train teams  
+Monitor performance",,,
+27,Strategic and Leadership Guidance System SDDS,منظومة التوجيه الاستراتيجي والقيادي,Targeted Operating Model,"SDDS, strategic guidance, leadership alignment, governance, decision support","التوجيه الاستراتيجي, القيادة, المواءمة, الحوكمة, دعم القرار","Define strategic priorities  
+Align leadership  
+Establish guidance mechanisms  
+Communicate direction  
+Monitor execution",,,
+28,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Targeted Operating Model,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+29,Continuous Improvement,التحسين المستمر ,Targeted Operating Model,"continuous improvement, optimization, efficiency, performance improvement, PDCA","التحسين المستمر, تحسين الأداء, الكفاءة, التطوير, PDCA","Monitor performance 
+Identify improvement areas  
+Implement changes  
+Measure results  
+Repeat cycle",,,
+30,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Targeted Operating Model,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+31,Escalation Mechanism,اليه التصعيد,Targeted Operating Model,"escalation, issue management","تصعيد, إدارة المشكلات","Identify issue
+Escalate 
+Resolve
+ Track",,,
+32,Audit Process,عملية التدقيق ,Targeted Operating Model,"audit, compliance, review, controls","تدقيق, امتثال, مراجعة, رقابة","Define scope  
+Collect evidence 
+Evaluate compliance  
+Report findings  
+Follow-up actions",,,
+33,Implementation Roadmap Design,بناء وتصميم خارطة طريق التنفيذ,Targeted Operating Model,"roadmap, implementation, planning, timeline, milestones","خارطة الطريق, التنفيذ, التخطيط, الجدول الزمني, المراحل","Define objectives  
+Identify initiatives  
+Sequence activities  
+Set timeline and milestones  
+Assign responsibilities",,,
+34,Operating Model Maturity Assessment Tool,أداة قياس مستوى نضج النموذج التشغيلي ,Targeted Operating Model,"maturity, assessment",نضج النموذج,"Assess  
+Score  
+Identify gaps  
+Recommend",,,
+35,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Targeted Operating Model,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+36,Knowledge Transfer for Operating Model Improvement,نقل المعرفة لتطوير وتحسين النموذج التشغيلي,Targeted Operating Model,"knowledge transfer, operating model, capability building, process improvement, training","نقل المعرفة, النموذج التشغيلي, بناء القدرات, تحسين العمليات, التدريب","Identify operating model components 
+ Document processes and roles  
+Conduct targeted training 
+ Transfer knowledge to teams  
+Monitor application and improvement",,,
+37,Implementation & Knowledge Transfer,التطبيق ونقل المعرفة,Targeted Operating Model,"implementation, knowledge transfer, handover, capability building, training","التنفيذ, نقل المعرفة, التسليم, بناء القدرات, التدريب","Develop implementation plan  
+Execute activities  
+Conduct training sessions  
+Transfer knowledge to team  
+Monitor adoption",,,
+38,Capability and Skill Development ,تطوير القدرات والمهارات ,Targeted Operating Model,"capability development, skills, training, upskilling, workforce development","تطوير القدرات, المهارات, التدريب, رفع المهارات, تطوير الكوادر","Assess current skills  
+Identify gaps  
+Design development programs  
+Deliver training  
+Evaluate effectiveness",,,
+39,Skills Matrix,مصفوفة المهارات,Targeted Operating Model,"skills matrix, competencies, capability mapping, workforce, assessment","مصفوفة المهارات, الجدارات, توزيع المهارات, القوى العاملة, التقييم","Identify roles  
+List required skills  
+Assess current skill levels  
+Map gaps  
+Plan development",,,
+40,Training and Awareness Material Design,تصميم المواد التدريبية والتوعوية,Targeted Operating Model,"training materials, awareness, content design, learning, communication","المواد التدريبية, التوعية, تصميم المحتوى, التعلم, التواصل","Define objectives 
+ Identify audience  
+Design content  
+Develop materials  
+Deliver and evaluate",,,
+41,Training Package Design,تصميم حقيبة تدريبية ,Targeted Operating Model,"training package, curriculum design, learning materials, training program, development","حقيبة تدريبية, تصميم المناهج, المواد التدريبية, برنامج تدريبي, التطوير","Define learning objectives  
+Structure curriculum 
+ Develop materials  
+Design activities  
+Review and finalize",,,
+42,Workshop Management ,إدارة ورش العمل ,Targeted Operating Model,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+43,Master Plan Tool,أداة الخطة الرئيسية ,Targeted Operating Model,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+11,Project Management,إدارة المشاريع,Project Management Service Methodologies,"project management, planning, execution, monitoring, delivery","إدارة المشاريع, التخطيط, التنفيذ, المتابعة, التسليم","Initiate project  
+Plan activities  
+Execute tasks  
+Monitor progress 
+ Close project",,,
+12,Managing Projects & Programs,إدارة المشاريع والبرامج,Project Management Service Methodologies,"project management, program","إدارة المشاريع, البرامج","Plan
+Execute
+Monitor 
+Close",,,
+13,Evaluating initiatives & Developing detailed action plan ,تقييم المبادرات ووضع خطة تنفيذية تفصيلية,Project Management Service Methodologies,"initiatives, evaluation, action plan","المبادرات, تقييم, خطة","Evaluate initiatives
+Prioritize
+Build plan
+Execute",,,
+14,Prioritizing Procedure Implementation,تحديد الأولويات في تنفيذ الاجراءات ,Project Management Service Methodologies,"prioritization, procedures","تحديد الأولويات, الإجراءات","Identify procedures  
+Rank 
+ Implement 
+ Track",,,
+15,Feasibility Study ,دراسة الجدوى,Project Management Service Methodologies,"feasibility, cost, benefit","دراسة الجدوى, التكلفة, العائد","Analyze costs 
+Evaluate benefits  
+Assess risks 
+Decide",,,
+16,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Project Management Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+17,Decision Making ,دعم اتخاذ القرار,Project Management Service Methodologies,"decision making, analysis, options","اتخاذ القرار, تحليل, خيارات","Define problem
+Evaluate options
+Decide
+Implement",,,
+18,Opportunity Realization System,منظومة تحقيق الفرص,Project Management Service Methodologies,"opportunity realization, value capture, benefits tracking, initiatives, performance","تحقيق الفرص, تعظيم القيمة, تتبع المنافع, المبادرات, الأداء","Identify opportunities  
+Evaluate value  
+Prioritize initiatives  
+Implement actions  
+Track realized benefits",,,
+19,Elements of Project Planning,عناصر خطة المشروع,Project Management Service Methodologies,"project planning, scope, timeline","تخطيط المشاريع, نطاق, جدول","Define scope
+Plan timeline
+Allocate resources
+Monitor",,,
+20,Master Plan Tool,أداة الخطة الرئيسية ,Project Management Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+21,RACI,مصفوفة المسؤوليات,Project Management Service Methodologies,"roles, responsibilities, RACI","المسؤوليات, الأدوار","List tasks
+Assign RACI
+Validate",,,
+22,Stakeholder Management Approach , إدارة أصحاب المصلحة,Project Management Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+23,Risk Management Strategy ,تقييم المخاطر,Project Management Service Methodologies,"risk management, mitigation",إدارة المخاطر,"Identify
+Assess 
+Mitigate 
+Monitor",,,
+24,Risk Management Strategy ,تقييم المخاطر,Project Management Service Methodologies,"risk management, mitigation",إدارة المخاطر,"Identify
+Assess 
+Mitigate 
+Monitor",,,
+25,Risk Assessment Matrix,مصفوفة تقييم المخاطر,Project Management Service Methodologies,"risk, matrix, assessment","المخاطر, تقييم","Identify risks
+Assess impact 
+Score
+Prioritize",,,
+26,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Project Management Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+27,Escalation Mechanism,اليه التصعيد,Project Management Service Methodologies,"escalation, issue management","تصعيد, إدارة المشكلات","Identify issue
+Escalate 
+Resolve
+ Track",,,
+29,Daily Direction Setting DDS,الأجتماع التوجيهي اليومي ,Project Management Service Methodologies,"DDS, daily management, alignment, performance tracking, operations","التوجيه اليومي, متابعة يومية, المواءمة, الأداء, العمليات","Set daily priorities  
+Review progress 
+Align team  
+Identify issues 
+Track actions",,,
+30,Day One Ownership DOO,تمكين الملكية من اليوم الأول,Project Management Service Methodologies,"ownership, accountability, responsibility, empowerment, governance","الملكية, المساءلة, المسؤولية, التمكين, الحوكمة","Define ownership 
+Assign responsibilities  
+Empower teams  
+Monitor accountability  
+Reinforce ownership",,,
+31,Operational Governance Model,نموذج الحوكمة التشغيلية ,Project Management Service Methodologies,"governance, operations",الحوكمة التشغيلية,"Define structure  
+Assign roles  
+Define decisions",,,
+32-33,PDCA Continuous Improvement,منهجية التحسين المستمر ,Project Management Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+34,Close Gaps & Identify Improvement opportunities ,تحديد الفجوات وفرص التحسين,Project Management Service Methodologies,"gap, improvement, opportunity","فجوات, تحسين, فرص","Identify gaps
+Analyze
+Prioritize
+Define actions",,,
+35,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Project Management Service Methodologies,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+36,Workshop Management ,إدارة ورش العمل ,Project Management Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+37,Standard Operating system activating model ,نموذج تفعيل منظومة التشغيل القياسية,Project Management Service Methodologies,"SOP, activation",التشغيل القياسي,"Define SOP  
+Train  
+Implement  
+Monitor",,,
+38,Workshop design,تصميم ورش العمل,Project Management Service Methodologies,"workshop, facilitation, design","ورش العمل, تصميم, التيسير","Define objective
+Design agenda
+Prepare materials
+Facilitate",,,
+39,Capability Building ,تطوير القدرات,Project Management Service Methodologies,"capability, skills, development","تطوير القدرات, المهارات","Assess gaps
+Design programs
+Train
+Evaluate",,,
+40,Skills Matrix,مصفوفة المهارات,Project Management Service Methodologies,"skills matrix, competencies, capability mapping, workforce, assessment","مصفوفة المهارات, الجدارات, توزيع المهارات, القوى العاملة, التقييم","Identify roles  
+List required skills  
+Assess current skill levels  
+Map gaps  
+Plan development",,,
+1,Project Initiation Preparation,التجهيز لإطلاق المشروع,Strategy Management Service Methodologies,"project initiation, kickoff, planning, scope, stakeholders","إطلاق المشروع, التهيئة, التخطيط, النطاق, أصحاب المصلحة","Define project scope 
+ Identify stakeholders  
+Develop initial plan  
+Secure approvals  
+Conduct kickoff",,,
+1,Strategic Performance Evaluation Practices,ممارسات التقييم الاستراتيجي وقياس الأداء,Strategy Management Service Methodologies,"performance, strategy",تقييم الأداء,"Define metrics  
+Evaluate  
+Improve",,,
+1,Strategic and Leadership Guidance System SDDS,منظومة التوجيه الاستراتيجي والقيادي,Strategy Management Service Methodologies,"SDDS, strategic guidance, leadership alignment, governance, decision support","التوجيه الاستراتيجي, القيادة, المواءمة, الحوكمة, دعم القرار","Define strategic priorities  
+Align leadership  
+Establish guidance mechanisms  
+Communicate direction  
+Monitor execution",,,
+1,Benchmarking,القياس المعيارية وأفضل الممارسات,Strategy Management Service Methodologies,"benchmarking, best practice",أفضل الممارسات,"Select benchmark 
+Compare 
+Identify gaps 
+Apply",,,
+1,SWOT Analysis,تحليل SWOT,Strategy Management Service Methodologies,"SWOT, strengths, weaknesses, opportunities, threats, strategic analysis","تحليل SWOT, نقاط القوة, نقاط الضعف, الفرص, التهديدات, التحليل الاستراتيجي","Identify strengths 
+ Identify weaknesses 
+ Identify opportunities  
+Identify threats  
+Develop strategic actions",,,
+1, PESTEL,تحليل PESTEL,Strategy Management Service Methodologies,"PESTEL, external analysis, political, economic, social, technological, environmental, legal","تحليل PESTEL, التحليل الخارجي, سياسي, اقتصادي, اجتماعي, تقني, بيئي, قانوني","Identify PESTEL factors 
+ Analyze impact of each factor  
+Assess risks and opportunities 
+ Integrate findings into strategy",,,
+1,Porter’s Five Forces Analysis,قوات بورتر الخمسة,Strategy Management Service Methodologies,"porter five forces, industry analysis, competition, market, strategy","قوى بورتر الخمسة, تحليل الصناعة, المنافسة, السوق, الاستراتيجية","Identify industry forces 
+ Analyze competitive intensity  
+Assess market attractiveness 
+Identify opportunities and threats 
+Inform strategy",,,
+1,Stakeholder Management Approach , إدارة أصحاب المصلحة,Strategy Management Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+1,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Strategy Management Service Methodologies,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+1,Comprehensive Problem Solving,حل المشكلات الشاملة,Strategy Management Service Methodologies,"problem solving, root cause analysis, troubleshooting, issue resolution, analysis","حل المشكلات, تحليل السبب الجذري, معالجة المشاكل, تحليل, حلول","Define problem 
+Analyze causes 
+Identify root cause 
+Develop solutions 
+ Implement and validate",,,
+2,Data Collection and Analysis,جمع وتحليل البيانات ,Strategy Management Service Methodologies,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+2,Stakeholder Management Approach , إدارة أصحاب المصلحة,Strategy Management Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+2,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Strategy Management Service Methodologies,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+2,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Strategy Management Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+2,Operating Model Maturity Assessment Tool,أداة قياس مستوى نضج النموذج التشغيلي ,Strategy Management Service Methodologies,"maturity, assessment",نضج النموذج,"Assess  
+Score  
+Identify gaps  
+Recommend",,,
+2,Workshop Management ,إدارة ورش العمل ,Strategy Management Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+2,Master Plan Tool,أداة الخطة الرئيسية ,Strategy Management Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+2,Business Process Maturity Assessment Tool,أداة دراسة وتقييم نضج إجراءات العمل ,Strategy Management Service Methodologies,"process maturity, assessment, capability, benchmarking, evaluation","نضج العمليات, تقييم, القدرات, المقارنة المعيارية, تحليل","Define maturity criteria  
+Assess current processes  
+Score maturity level  
+Identify gaps  
+Recommend improvements",,,
+3,Data Collection and Analysis,جمع وتحليل البيانات ,Strategy Management Service Methodologies,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+4,Operating Model Maturity Assessment Tool,أداة قياس مستوى نضج النموذج التشغيلي ,Strategy Management Service Methodologies,"maturity, assessment",نضج النموذج,"Assess  
+Score  
+Identify gaps  
+Recommend",,,
+5,Stakeholder Management Approach , إدارة أصحاب المصلحة,Strategy Management Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+6,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Strategy Management Service Methodologies,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+7,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Strategy Management Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+8,Workshop Management ,إدارة ورش العمل ,Strategy Management Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+9,Master Plan Tool,أداة الخطة الرئيسية ,Strategy Management Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+10,Business Process Maturity Assessment Tool,أداة دراسة وتقييم نضج إجراءات العمل ,Strategy Management Service Methodologies,"process maturity, assessment, capability, benchmarking, evaluation","نضج العمليات, تقييم, القدرات, المقارنة المعيارية, تحليل","Define maturity criteria  
+Assess current processes  
+Score maturity level  
+Identify gaps  
+Recommend improvements",,,
+11,Balanced Scorecard (BSC),بطاقة الأداء المتوازن,Strategy Management Service Methodologies,"balanced scorecard, KPI, performance management, strategy alignment","بطاقة الأداء المتوازن, مؤشرات الأداء, قياس الأداء, الاستراتيجية","Define perspectives  
+Set strategic objectives  
+Define KPIs  
+Set targets  
+Monitor and review performance",,,
+12,OGSM Framework,OGSM منهجية,Strategy Management Service Methodologies,"OGSM, objectives, goals, strategies, measures, strategic planning","OGSM, الأهداف, الغايات, الاستراتيجيات, المؤشرات, التخطيط الاستراتيجي","Define objectives  
+Set goals  
+Develop strategies  
+Define measures 
+Track performance",,,
+13,SWOT Analysis,تحليل SWOT,Strategy Management Service Methodologies,"SWOT, strengths, weaknesses, opportunities, threats, strategic analysis","تحليل SWOT, نقاط القوة, نقاط الضعف, الفرص, التهديدات, التحليل الاستراتيجي","Identify strengths 
+ Identify weaknesses 
+ Identify opportunities  
+Identify threats  
+Develop strategic actions",,,
+14,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Strategy Management Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+15,Strategy Development & Execution System,نظام تطوير وتطبيق الإستراتيجية ,Strategy Management Service Methodologies,"strategy development, execution, planning, governance, performance management","تطوير الاستراتيجية, تنفيذ الاستراتيجية, التخطيط, الحوكمة, إدارة الأداء","Define strategic vision  
+Develop strategy  
+Translate into initiatives  
+Execute plans  
+Monitor performance",,,
+16,Strategy Alignment,مواءمة الاستراتيجيات,Strategy Management Service Methodologies,"strategy alignment, objectives, integration, coordination, performance","مواءمة الاستراتيجيات, الأهداف, التكامل, التنسيق, الأداء","Review strategies  
+Identify overlaps  
+Align objectives  
+Coordinate execution  
+Monitor alignment",,,
+17,Strategic Objective Card,بطاقة الهدف الاستراتيجي ,Strategy Management Service Methodologies,"strategic objective, goal setting, KPI alignment, performance, planning","الهدف الاستراتيجي, تحديد الأهداف, مواءمة المؤشرات, الأداء, التخطيط","Define objective  
+Align with strategy  
+Link KPIs  
+Assign ownership  
+Monitor progress",,,
+18,KPI Card,بطاقة مؤشر الأداء,Strategy Management Service Methodologies,"KPI, performance metric, indicator, tracking, measurement","مؤشر الأداء, بطاقة الأداء, القياس, المتابعة, التقييم","Define KPI 
+ Set target  
+Identify data source  
+Assign owner  
+Monitor and report",,,
+19,CREAM ,تحليل الاعتمادية البشرية والأخطاء,Strategy Management Service Methodologies,"human reliability, error analysis, cognitive analysis, risk, safety","الاعتمادية البشرية, تحليل الأخطاء, التحليل المعرفي, المخاطر, السلامة","Define task context  
+Identify human actions  
+Analyze conditions 
+ Assess error probability 
+ Recommend controls",,,
+21,SMART Goals Framework,سمارت SMART,Strategy Management Service Methodologies,"SMART goals, objectives, measurable, planning, performance","سمارت, الأهداف الذكية, قابلة للقياس, التخطيط, الأداء","Define specific goal  
+Ensure measurable criteria  
+Confirm achievability  
+Align with relevance  
+Set time-bound target",,,
+22,OGSM Framework,OGSM منهجية,Strategy Management Service Methodologies,"OGSM, objectives, goals, strategies, measures, strategic planning","OGSM, الأهداف, الغايات, الاستراتيجيات, المؤشرات, التخطيط الاستراتيجي","Define objectives  
+Set goals  
+Develop strategies  
+Define measures 
+Track performance",,,
+23,Strategic Objective Card,بطاقة الهدف الاستراتيجي ,Strategy Management Service Methodologies,"strategic objective, goal setting, KPI alignment, performance, planning","الهدف الاستراتيجي, تحديد الأهداف, مواءمة المؤشرات, الأداء, التخطيط","Define objective  
+Align with strategy  
+Link KPIs  
+Assign ownership  
+Monitor progress",,,
+24,KPI Card,بطاقة مؤشر الأداء,Strategy Management Service Methodologies,"KPI, performance metric, indicator, tracking, measurement","مؤشر الأداء, بطاقة الأداء, القياس, المتابعة, التقييم","Define KPI 
+ Set target  
+Identify data source  
+Assign owner  
+Monitor and report",,,
+25,Initiative Evaluation,تقييم المبادرات ,Strategy Management Service Methodologies,"initiative evaluation, prioritization, impact assessment, feasibility, ROI","تقييم المبادرات, تحديد الأولويات, تقييم الأثر, الجدوى, العائد","Define evaluation criteria  
+Assess impact and feasibility  
+Score initiatives  
+Rank priorities  
+Recommend actions",,,
+26,Implementation Roadmap Design,بناء وتصميم خارطة طريق التنفيذ,Strategy Management Service Methodologies,"roadmap, implementation, planning, timeline, milestones","خارطة الطريق, التنفيذ, التخطيط, الجدول الزمني, المراحل","Define objectives  
+Identify initiatives  
+Sequence activities  
+Set timeline and milestones  
+Assign responsibilities",,,
+27,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Strategy Management Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+28,Governance Requirements Model,نموذج متطلبات الحوكمة ,Strategy Management Service Methodologies,"governance, requirements, compliance","الحوكمة, المتطلبات","Define requirement
+ Align
+Implement
+Monitor",,,
+29,Master Plan Tool,أداة الخطة الرئيسية ,Strategy Management Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+30,Strategic Objective Card,بطاقة الهدف الاستراتيجي ,Strategy Management Service Methodologies,"strategic objective, goal setting, KPI alignment, performance, planning","الهدف الاستراتيجي, تحديد الأهداف, مواءمة المؤشرات, الأداء, التخطيط","Define objective  
+Align with strategy  
+Link KPIs  
+Assign ownership  
+Monitor progress",,,
+31,Integrated Operating Model,نموذج التشغيل المتكامل,Strategy Management Service Methodologies,"integrated operating model, organization design, processes, governance, alignment","نموذج التشغيل المتكامل, تصميم المنظمة, العمليات, الحوكمة, المواءمة","Define strategy alignment  
+Design structure 
+ Integrate processes  
+Align governance 
+ Implement and monitor",,,
+32,Governance Requirements Model,نموذج متطلبات الحوكمة ,Strategy Management Service Methodologies,"governance, requirements, compliance","الحوكمة, المتطلبات","Define requirement
+ Align
+Implement
+Monitor",,,
+33,Full-Time Equivalent (FTE),معامل الدوام الكامل ,Strategy Management Service Methodologies,"FTE, workforce, staffing, capacity, resource planning","معامل الدوام الكامل, القوى العاملة, التوظيف, السعة, تخطيط الموارد","Define workload  
+Calculate required hours  
+Convert to FTE  
+Compare with current staffing  
+Adjust workforce plan",,,
+34,Competency Framework Design,تصميم إطار الجدارات,Strategy Management Service Methodologies,"competency framework, skills, roles, capability, HR development","إطار الجدارات, المهارات, الأدوار, القدرات, تطوير الموارد البشرية","Define roles 
+ Identify required competencies 
+ Develop framework 
+ Validate with stakeholders 
+ Implement and update",,,
+35,Process Structure Design,هيكلية اجراءات العمل,Strategy Management Service Methodologies,"process structure, workflow design, procedures, standardization, organization","هيكلة العمليات, تصميم سير العمل, الإجراءات, التوحيد, التنظيم","Identify processes  
+Define structure  
+Map workflows  
+Assign responsibilities  
+Document procedures",,,
+36,Process Mapping,رسم العمليات ,Strategy Management Service Methodologies,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+37,Process Optimization,تحسين إجراءات العمل ,Strategy Management Service Methodologies,"process optimization, efficiency, workflow improvement, cost reduction, performance","تحسين العمليات, الكفاءة, تطوير سير العمل, خفض التكاليف, الأداء","Analyze current process 
+ Identify inefficiencies  
+Redesign workflow 
+ Implement improvements  
+Monitor results",,,
+38,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Strategy Management Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+39,Daily Direction Setting (DDS) System,نظام التوجيه القيادي DDS,Strategy Management Service Methodologies,"DDS, daily management, alignment","التوجيه اليومي, متابعة يومية","Set priorities
+Review progress
+Align team
+Track actions",,,
+40,Operational Governance Model,نموذج الحوكمة التشغيلية ,Strategy Management Service Methodologies,"governance, operations",الحوكمة التشغيلية,"Define structure  
+Assign roles  
+Define decisions",,,
+41,Strategic and Leadership Guidance System SDDS,منظومة التوجيه الاستراتيجي والقيادي,Strategy Management Service Methodologies,"SDDS, strategic guidance, leadership alignment, governance, decision support","التوجيه الاستراتيجي, القيادة, المواءمة, الحوكمة, دعم القرار","Define strategic priorities  
+Align leadership  
+Establish guidance mechanisms  
+Communicate direction  
+Monitor execution",,,
+42,PDCA Continuous Improvement,منهجية التحسين المستمر ,Strategy Management Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+43,PMO Services,خدمات مكتب إدارة المشاريع,Strategy Management Service Methodologies,"PMO, project support, governance","مكتب المشاريع, إدارة المشاريع, دعم المشاريع","Define services
+Support projects
+Track progress
+Report",,,
+44,Governance Operating Model,نموذج تشغيل الحوكمة ,Strategy Management Service Methodologies,"governance, operating model, decision rights, structure, accountability","الحوكمة, نموذج التشغيل, صلاحيات القرار, الهيكلة, المساءلة","Define governance structure  
+Assign decision rights  
+Establish committees  
+Define processes  
+Monitor effectiveness",,,
+45,Risk & Issues Management Process,عملية ادارة المخاطر والمعوقات ,Strategy Management Service Methodologies,"risk management, issues management, mitigation, monitoring, governance","إدارة المخاطر, إدارة المعوقات, التخفيف, المتابعة, الحوكمة","Identify risks and issues  
+Assess impact and likelihood  
+Define mitigation actions  
+Track and monitor  
+Escalate when needed",,,
+46,Capability and Skill Development ,تطوير القدرات والمهارات ,Strategy Management Service Methodologies,"capability development, skills, training, upskilling, workforce development","تطوير القدرات, المهارات, التدريب, رفع المهارات, تطوير الكوادر","Assess current skills  
+Identify gaps  
+Design development programs  
+Deliver training  
+Evaluate effectiveness",,,
+47,Work Excellence & Follow-up Methodology,منهجية إتقان العمل والمتابعة,Strategy Management Service Methodologies,"work excellence, follow-up, performance tracking, quality, continuous improvemen","إتقان العمل, المتابعة, تتبع الأداء, الجودة, التحسين المستمر","Define standards  
+Execute tasks  
+Monitor performance  
+Follow up on actions 
+ Improve continuously",,,
+48,Workshop Management ,إدارة ورش العمل ,Strategy Management Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+49,Implementation & Knowledge Transfer,التطبيق ونقل المعرفة,Strategy Management Service Methodologies,"implementation, knowledge transfer, handover, capability building, training","التنفيذ, نقل المعرفة, التسليم, بناء القدرات, التدريب","Develop implementation plan  
+Execute activities  
+Conduct training sessions  
+Transfer knowledge to team  
+Monitor adoption",,,
+50,Skills Matrix,مصفوفة المهارات,Strategy Management Service Methodologies,"skills matrix, competencies, capability mapping, workforce, assessment","مصفوفة المهارات, الجدارات, توزيع المهارات, القوى العاملة, التقييم","Identify roles  
+List required skills  
+Assess current skill levels  
+Map gaps  
+Plan development",,,
+51,Workshop design,تصميم ورش العمل,Strategy Management Service Methodologies,"workshop, facilitation, design","ورش العمل, تصميم, التيسير","Define objective
+Design agenda
+Prepare materials
+Facilitate",,,
+52,Training and Awareness Material Design,تصميم المواد التدريبية والتوعوية,Strategy Management Service Methodologies,"training materials, awareness, content design, learning, communication","المواد التدريبية, التوعية, تصميم المحتوى, التعلم, التواصل","Define objectives 
+ Identify audience  
+Design content  
+Develop materials  
+Deliver and evaluate",,,
+1,Project Management (PMI Methodology),إدارة المشروع PMI,Executive Decision Support Service Methodologies,"PMI, project management",إدارة المشاريع,"Initiate  
+Plan  
+Execute  
+Monitor  
+Close",,,
+1,Strategic Performance Evaluation Practices,ممارسات التقييم الاستراتيجي وقياس الأداء,Executive Decision Support Service Methodologies,"performance, strategy",تقييم الأداء,"Define metrics  
+Evaluate  
+Improve",,,
+1,Operating Model Maturity Assessment Tool,أداة قياس مستوى نضج النموذج التشغيلي ,Executive Decision Support Service Methodologies,"maturity, assessment",نضج النموذج,"Assess  
+Score  
+Identify gaps  
+Recommend",,,
+1,Stakeholder Management Approach , إدارة أصحاب المصلحة,Executive Decision Support Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+1,Urgency Assessment,تحديد الحاجة الملحة للعمل,Executive Decision Support Service Methodologies,"urgency, prioritization, criticality, impact, time sensitivity","الحاجة الملحة, تحديد الأولويات, الأهمية, الأثر, الحساسية الزمنية","Define issue  
+Assess urgency level 
+ Evaluate impact  
+Prioritize actions  
+Initiate response",,,
+1,Waste Identification,تحديد مواطن الهدر,Executive Decision Support Service Methodologies,"waste identification, inefficiency, lean, non-value activities, process analysis","تحديد الهدر, عدم الكفاءة, الأنشطة غير ذات القيمة, التحليل, العمليات","Map processes 
+Identify non-value activities 
+Classify waste types 
+Quantify impact  
+Document findings",,,
+1,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Executive Decision Support Service Methodologies,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+1,Benchmarking,القياس المعيارية وأفضل الممارسات,Executive Decision Support Service Methodologies,"benchmarking, best practice",أفضل الممارسات,"Select benchmark 
+Compare 
+Identify gaps 
+Apply",,,
+2,Operating Model Maturity Assessment Tool,أداة قياس مستوى نضج النموذج التشغيلي ,Executive Decision Support Service Methodologies,"maturity, assessment",نضج النموذج,"Assess  
+Score  
+Identify gaps  
+Recommend",,,
+3,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Executive Decision Support Service Methodologies,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+4,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Executive Decision Support Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+5,Data Collection and Analysis,جمع وتحليل البيانات ,Executive Decision Support Service Methodologies,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+6,Stakeholder Mapping,تحليل أصحاب المصلحة,Executive Decision Support Service Methodologies,"mapping, stakeholders",تحليل أصحاب المصلحة,"Identify  
+Classify  
+Prioritize",,,
+7,Project Management (PMI Methodology),إدارة المشروع PMI,Executive Decision Support Service Methodologies,"PMI, project management",إدارة المشاريع,"Initiate  
+Plan  
+Execute  
+Monitor  
+Close",,,
+8,SWOT Analysis,تحليل SWOT,Executive Decision Support Service Methodologies,"SWOT, strengths, weaknesses, opportunities, threats, strategic analysis","تحليل SWOT, نقاط القوة, نقاط الضعف, الفرص, التهديدات, التحليل الاستراتيجي","Identify strengths 
+ Identify weaknesses 
+ Identify opportunities  
+Identify threats  
+Develop strategic actions",,,
+9,Total Operating Model ,النموذج التشغيلي الشامل,Executive Decision Support Service Methodologies,"operating model, organization, processes","نموذج تشغيلي, الهيكلة, العمليات","Define strategy 
+Design structure
+Define processes
+Align governance",,,
+10,Define Job Task Mechanism,آلية تحديد المهام الوظيفية,Executive Decision Support Service Methodologies,"job tasks, roles","المهام, الوظائف","Define roles 
+Assign tasks 
+Validate",,,
+11,Policy Building ,بناء السياسات,Executive Decision Support Service Methodologies,"policy, governance, framework","السياسات, الحوكمة, الإطار التنظيمي","Identify need
+Draft policy 
+Review
+Approve 
+Implement",,,
+12,Process Mapping,رسم العمليات ,Executive Decision Support Service Methodologies,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+13,Work Procedures Development ,تطويرإجراءات العمل,Executive Decision Support Service Methodologies,"procedures, development",تطوير الإجراءات,"Define  
+Design 
+Document 
+Implement",,,
+14,Governance Requirements Model,نموذج متطلبات الحوكمة ,Executive Decision Support Service Methodologies,"governance, requirements, compliance","الحوكمة, المتطلبات","Define requirement
+ Align
+Implement
+Monitor",,,
+15,Governance Operating Model,نموذج تشغيل الحوكمة ,Executive Decision Support Service Methodologies,"governance, operating model, decision rights, structure, accountability","الحوكمة, نموذج التشغيل, صلاحيات القرار, الهيكلة, المساءلة","Define governance structure  
+Assign decision rights  
+Establish committees  
+Define processes  
+Monitor effectiveness",,,
+16,Operational Governance Model,نموذج الحوكمة التشغيلية ,Executive Decision Support Service Methodologies,"governance, operations",الحوكمة التشغيلية,"Define structure  
+Assign roles  
+Define decisions",,,
+18,Business Process Improvement,تطوير إجراءات العمل ,Executive Decision Support Service Methodologies,"process improvement, efficiency, optimization, workflow, performance","تحسين العمليات, الكفاءة, تحسين الأداء, سير العمل, تطوير الإجراءات","Analyze current process 
+ Identify inefficiencies  
+Redesign process 
+ Implement improvements  
+Monitor performance",,,
+19,Standard Operating system activating model ,نموذج تفعيل منظومة التشغيل القياسية,Executive Decision Support Service Methodologies,"SOP, activation",التشغيل القياسي,"Define SOP  
+Train  
+Implement  
+Monitor",,,
+20,Operating Model Elements,عناصر النموذج التشغيلي ,Executive Decision Support Service Methodologies,"operating model, components",عناصر التشغيل,"Define structure  
+Define processes  
+Define governance",,,
+21,Prioritizing Procedure Implementation,تحديد الأولويات في تنفيذ الاجراءات ,Executive Decision Support Service Methodologies,"prioritization, procedures","تحديد الأولويات, الإجراءات","Identify procedures  
+Rank 
+ Implement 
+ Track",,,
+22,Feasibility Study ,دراسة الجدوى,Executive Decision Support Service Methodologies,"feasibility, cost, benefit","دراسة الجدوى, التكلفة, العائد","Analyze costs 
+Evaluate benefits  
+Assess risks 
+Decide",,,
+23,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Executive Decision Support Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+24,Decision Making ,دعم اتخاذ القرار,Executive Decision Support Service Methodologies,"decision making, analysis, options","اتخاذ القرار, تحليل, خيارات","Define problem
+Evaluate options
+Decide
+Implement",,,
+25,Opportunity Realization System,منظومة تحقيق الفرص,Executive Decision Support Service Methodologies,"opportunity realization, value capture, benefits tracking, initiatives, performance","تحقيق الفرص, تعظيم القيمة, تتبع المنافع, المبادرات, الأداء","Identify opportunities  
+Evaluate value  
+Prioritize initiatives  
+Implement actions  
+Track realized benefits",,,
+26,Elements of Project Planning,عناصر خطة المشروع,Executive Decision Support Service Methodologies,"project planning, scope, timeline","تخطيط المشاريع, نطاق, جدول","Define scope
+Plan timeline
+Allocate resources
+Monitor",,,
+27,Master Plan Tool,أداة الخطة الرئيسية ,Executive Decision Support Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+28,RACI,مصفوفة المسؤوليات,Executive Decision Support Service Methodologies,"roles, responsibilities, RACI","المسؤوليات, الأدوار","List tasks
+Assign RACI
+Validate",,,
+29,Stakeholder Management Approach , إدارة أصحاب المصلحة,Executive Decision Support Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+30,PDCA Continuous Improvement,منهجية التحسين المستمر ,Executive Decision Support Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+31,Risk Management Strategy ,تقييم المخاطر,Executive Decision Support Service Methodologies,"risk management, mitigation",إدارة المخاطر,"Identify
+Assess 
+Mitigate 
+Monitor",,,
+32,Risk Assessment Matrix,مصفوفة تقييم المخاطر,Executive Decision Support Service Methodologies,"risk, matrix, assessment","المخاطر, تقييم","Identify risks
+Assess impact 
+Score
+Prioritize",,,
+33,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Executive Decision Support Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+34,Escalation Mechanism,اليه التصعيد,Executive Decision Support Service Methodologies,"escalation, issue management","تصعيد, إدارة المشكلات","Identify issue
+Escalate 
+Resolve
+ Track",,,
+35,Daily Direction Setting DDS,الأجتماع التوجيهي اليومي ,Executive Decision Support Service Methodologies,"DDS, daily management, alignment, performance tracking, operations","التوجيه اليومي, متابعة يومية, المواءمة, الأداء, العمليات","Set daily priorities  
+Review progress 
+Align team  
+Identify issues 
+Track actions",,,
+36,Day One Ownership DOO,تمكين الملكية من اليوم الأول,Executive Decision Support Service Methodologies,"ownership, accountability, responsibility, empowerment, governance","الملكية, المساءلة, المسؤولية, التمكين, الحوكمة","Define ownership 
+Assign responsibilities  
+Empower teams  
+Monitor accountability  
+Reinforce ownership",,,
+37,Operational Governance Model,نموذج الحوكمة التشغيلية ,Executive Decision Support Service Methodologies,"governance, operations",الحوكمة التشغيلية,"Define structure  
+Assign roles  
+Define decisions",,,
+38-39,PDCA Continuous Improvement,منهجية التحسين المستمر ,Executive Decision Support Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+40,Close Gaps & Identify Improvement opportunities ,تحديد الفجوات وفرص التحسين,Executive Decision Support Service Methodologies,"gap, improvement, opportunity","فجوات, تحسين, فرص","Identify gaps
+Analyze
+Prioritize
+Define actions",,,
+41,Gap Analysis and root cause identification,تحليل الفجوات وتحديد الأسباب الجذرية,Executive Decision Support Service Methodologies,"gap analysis, root cause, problem diagnosis, performance gaps, analysis","تحليل الفجوات, الأسباب الجذرية, تشخيص المشاكل, فجوات الأداء, تحلي","Define desired state  
+Assess current state  
+Identify gaps  
+Analyze root causes  
+Recommend solutions",,,
+42,Workshop Management ,إدارة ورش العمل ,Executive Decision Support Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+43,Standard Operating system activating model ,نموذج تفعيل منظومة التشغيل القياسية,Executive Decision Support Service Methodologies,"SOP, activation",التشغيل القياسي,"Define SOP  
+Train  
+Implement  
+Monitor",,,
+44,Workshop design,تصميم ورش العمل,Executive Decision Support Service Methodologies,"workshop, facilitation, design","ورش العمل, تصميم, التيسير","Define objective
+Design agenda
+Prepare materials
+Facilitate",,,
+45,Capability Building ,تطوير القدرات,Executive Decision Support Service Methodologies,"capability, skills, development","تطوير القدرات, المهارات","Assess gaps
+Design programs
+Train
+Evaluate",,,
+46,Skills Matrix,مصفوفة المهارات,Executive Decision Support Service Methodologies,"skills matrix, competencies, capability mapping, workforce, assessment","مصفوفة المهارات, الجدارات, توزيع المهارات, القوى العاملة, التقييم","Identify roles  
+List required skills  
+Assess current skill levels  
+Map gaps  
+Plan development",,,
+1,Customer Satisfaction Measurement, قياس رضا المستفيدين,Client Experience Service Methodologies,"satisfaction, survey, feedback","رضا المستفيدين, استطلاع, تقييم","Design survey
+Collect feedback
+Analyze
+Improve",,,
+3,Reference Comparison,المقارنة المعيارية,Client Experience Service Methodologies,"comparison, benchmarking",مقارنة معيارية,"Identify reference 
+Compare 
+Analyze 
+Improve",,,
+4,Project Management (PMI Methodology),إدارة المشروع PMI,Client Experience Service Methodologies,"PMI, project management",إدارة المشاريع,"Initiate  
+Plan  
+Execute  
+Monitor  
+Close",,,
+6,Work Procedures Development ,تطويرإجراءات العمل,Client Experience Service Methodologies,"procedures, development",تطوير الإجراءات,"Define  
+Design 
+Document 
+Implement",,,
+7,Governance Requirements Model,نموذج متطلبات الحوكمة ,Client Experience Service Methodologies,"governance, requirements, compliance","الحوكمة, المتطلبات","Define requirement
+ Align
+Implement
+Monitor",,,
+9,Project Management (PMI Methodology),إدارة المشروع PMI,Client Experience Service Methodologies,"PMI, project management",إدارة المشاريع,"Initiate  
+Plan  
+Execute  
+Monitor  
+Close",,,
+10,Managing Projects & Programs,إدارة المشاريع والبرامج,Client Experience Service Methodologies,"project management, program","إدارة المشاريع, البرامج","Plan
+Execute
+Monitor 
+Close",,,
+11,Evaluating initiatives & Developing detailed action plan ,تقييم المبادرات ووضع خطة تنفيذية تفصيلية,Client Experience Service Methodologies,"initiatives, evaluation, action plan","المبادرات, تقييم, خطة","Evaluate initiatives
+Prioritize
+ Build plan
+Execute",,,
+12,Prioritizing Procedure Implementation,تحديد الأولويات في تنفيذ الاجراءات ,Client Experience Service Methodologies,"prioritization, procedures","تحديد الأولويات, الإجراءات","Identify procedures  
+Rank 
+ Implement 
+ Track",,,
+13,Feasibility Study ,دراسة الجدوى,Client Experience Service Methodologies,"feasibility, cost, benefit","دراسة الجدوى, التكلفة, العائد","Analyze costs 
+Evaluate benefits  
+Assess risks 
+Decide",,,
+14,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Client Experience Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+15,Decision Making ,دعم اتخاذ القرار,Client Experience Service Methodologies,"decision making, analysis, options","اتخاذ القرار, تحليل, خيارات","Define problem
+Evaluate options
+Decide
+Implement",,,
+16,Opportunity Realization System,منظومة تحقيق الفرص,Client Experience Service Methodologies,"opportunity realization, value capture, benefits tracking, initiatives, performance","تحقيق الفرص, تعظيم القيمة, تتبع المنافع, المبادرات, الأداء","Identify opportunities  
+Evaluate value  
+Prioritize initiatives  
+Implement actions  
+Track realized benefits",,,
+17,Elements of Project Planning,عناصر خطة المشروع,Client Experience Service Methodologies,"project planning, scope, timeline","تخطيط المشاريع, نطاق, جدول","Define scope
+Plan timeline
+Allocate resources
+Monitor",,,
+18,Master Plan Tool,أداة الخطة الرئيسية ,Client Experience Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+19,RACI,مصفوفة المسؤوليات,Client Experience Service Methodologies,"roles, responsibilities, RACI","المسؤوليات, الأدوار","List tasks
+Assign RACI
+Validate",,,
+20,Stakeholder Management Approach , إدارة أصحاب المصلحة,Client Experience Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+21,Risk Management Strategy ,تقييم المخاطر,Client Experience Service Methodologies,"risk management, mitigation",إدارة المخاطر,"Identify
+Assess 
+Mitigate 
+Monitor",,,
+22,Risk Management Strategy ,تقييم المخاطر,Client Experience Service Methodologies,"risk management, mitigation",إدارة المخاطر,"Identify
+Assess 
+Mitigate 
+Monitor",,,
+23,Risk Assessment Matrix,مصفوفة تقييم المخاطر,Client Experience Service Methodologies,"risk, matrix, assessment","المخاطر, تقييم","Identify risks
+Assess impact 
+Score
+Prioritize",,,
+24,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Client Experience Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+25,Escalation Mechanism,اليه التصعيد,Client Experience Service Methodologies,"escalation, issue management","تصعيد, إدارة المشكلات","Identify issue
+Escalate 
+Resolve
+ Track",,,
+27,Daily Direction Setting DDS,الأجتماع التوجيهي اليومي ,Client Experience Service Methodologies,"DDS, daily management, alignment, performance tracking, operations","التوجيه اليومي, متابعة يومية, المواءمة, الأداء, العمليات","Set daily priorities  
+Review progress 
+Align team  
+Identify issues 
+Track actions",,,
+28,Day One Ownership DOO,تمكين الملكية من اليوم الأول,Client Experience Service Methodologies,"ownership, accountability, responsibility, empowerment, governance","الملكية, المساءلة, المسؤولية, التمكين, الحوكمة","Define ownership 
+Assign responsibilities  
+Empower teams  
+Monitor accountability  
+Reinforce ownership",,,
+29,Operational Governance Model,نموذج الحوكمة التشغيلية ,Client Experience Service Methodologies,"governance, operations",الحوكمة التشغيلية,"Define structure  
+Assign roles  
+Define decisions",,,
+30-31,PDCA Continuous Improvement,منهجية التحسين المستمر ,Client Experience Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+32,Close Gaps & Identify Improvement opportunities ,تحديد الفجوات وفرص التحسين,Client Experience Service Methodologies,"gap, improvement, opportunity","فجوات, تحسين, فرص","Identify gaps
+Analyze
+Prioritize
+Define actions",,,
+33,Gap Analysis and root cause identification,تحليل الفجوات وتحديد الأسباب الجذرية,Client Experience Service Methodologies,"gap analysis, root cause, problem diagnosis, performance gaps, analysis","تحليل الفجوات, الأسباب الجذرية, تشخيص المشاكل, فجوات الأداء, تحلي","Define desired state  
+Assess current state  
+Identify gaps  
+Analyze root causes  
+Recommend solutions",,,
+34,Workshop Management ,إدارة ورش العمل ,Client Experience Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+35,Standard Operating system activating model ,نموذج تفعيل منظومة التشغيل القياسية,Client Experience Service Methodologies,"SOP, activation",التشغيل القياسي,"Define SOP  
+Train  
+Implement  
+Monitor",,,
+36,Workshop design,تصميم ورش العمل,Client Experience Service Methodologies,"workshop, facilitation, design","ورش العمل, تصميم, التيسير","Define objective
+Design agenda
+Prepare materials
+Facilitate",,,
+37,Capability Building ,تطوير القدرات,Client Experience Service Methodologies,"capability, skills, development","تطوير القدرات, المهارات","Assess gaps
+Design programs
+Train
+Evaluate",,,
+38,Skills Matrix,مصفوفة المهارات,Client Experience Service Methodologies,"skills matrix, competencies, capability mapping, workforce, assessment","مصفوفة المهارات, الجدارات, توزيع المهارات, القوى العاملة, التقييم","Identify roles  
+List required skills  
+Assess current skill levels  
+Map gaps  
+Plan development",,,
+1,SIRI Assessment,تقييم المدقق سيري ,Factories of the future Service Methodologies,"SIRI, smart industry, maturity assessment, Industry 4.0, capability","سيري, الصناعة الذكية, تقييم النضج, الصناعة 4.0, القدرات","Define assessment scope 
+ Evaluate across SIRI dimensions  
+Score maturity levels  
+Identify gaps  
+Recommend improvement roadmap",,,
+2,The LEAD Framework ,إطار LEAD للتحول الصناعي,Factories of the future Service Methodologies,"LEAD, industrial transformation, learning, evaluation, architecture, delivery","إطار LEAD, التحول الصناعي, التعلم, التقييم, التصميم, التنفيذ","Learn current state  
+Evaluate capabilities  
+Architect solutions  
+Deliver transformation",,,
+3,The SIRI Framework ,إطار SIRI (مؤشر جاهزية الصناعة الذكية),Factories of the future Service Methodologies,"SIRI, smart industry readiness, Industry 4.0, maturity model, digital transformation","إطار سيري, جاهزية الصناعة الذكية, الصناعة 4.0, نموذج النضج, التحول الرقمي","Assess current maturity  
+Analyze dimensions  
+Identify gaps  
+Define target state  
+Develop transformation plan",,,
+4,The TIER Framework,إطار TIER لتحديد أولويات مبادرات التحول الصناعي,Factories of the future Service Methodologies,"TIER, prioritization, transformation initiatives, impact, readiness","إطار TIER, تحديد الأولويات, مبادرات التحول, الأثر, الجاهزية","Assess initiatives 
+ Evaluate impact  
+Align with strategy  
+Rank priorities  
+Select initiatives",,,
+5,The Prioritsation Matrix,مصفوفة تحديد الأولويات,Factories of the future Service Methodologies,"prioritization, matrix, impact, effort, decision making","تحديد الأولويات, مصفوفة, الأثر, الجهد, اتخاذ القرار","Define criteria  
+Assess impact and effort  
+Plot initiatives  
+Rank priorities  
+Select actions",,,
+6,Factory Digital Transformation Plan,تصميم خطة التحول الرقمي للمصنع,Factories of the future Service Methodologies,"digital transformation, factory, automation, industry 4.0, smart manufacturing","التحول الرقمي, المصنع, الأتمتة, الصناعة 4.0, التصنيع الذكي","Assess current state  
+Define digital vision  
+Identify initiatives  
+Develop roadmap  
+Implement and monitor",,,
+7,The SIRI Transformation Plan ,خطة التحول وفق إطار SIRI,Factories of the future Service Methodologies,"SIRI, transformation plan, Industry 4.0, roadmap, digital transformation","خطة التحول سيري, الصناعة 4.0, خارطة الطريق, التحول الرقمي","Define target state  
+Identify initiatives  
+Prioritize actions  
+Develop roadmap  
+Execute and monitor",,,
+8,SIRI Future state Analysis ,تحليل الحالة المستقبلية وفق نموذج SIRI,Factories of the future Service Methodologies,"SIRI, future state, Industry 4.0, target state, transformation","سيري, الحالة المستقبلية, الصناعة 4.0, الوضع المستهدف, التحول","Define target maturity  
+Map desired capabilities  
+Identify transformation gaps  
+Prioritize initiatives  
+Align with roadmap",,,
+9,SIRI Transformation Initiative ,مبادرة التحول وفق نموذج SIRI,Factories of the future Service Methodologies,"SIRI, transformation, Industry 4.0, digital transformation, initiatives","سيري, التحول, الصناعة 4.0, التحول الرقمي, المبادرات","Identify initiatives from SIRI gaps 
+ Define scope and objectives 
+ Prioritize initiatives  
+Execute implementation 
+ Monitor progress",,,
+10,Transformation Roadmap ,خارطة طريق التحول,Factories of the future Service Methodologies,"transformation roadmap, strategy execution, phases, milestones, implementation","خارطة طريق التحول, تنفيذ الاستراتيجية, المراحل, المعالم, التنفيذ","Define vision  
+Identify initiatives 
+ Sequence phases  
+Set milestones  
+Execute and monitor",,,
+11,Incentives & Grants Utilization,الاستفادة من الحوافز والمبادرات والمنح,Factories of the future Service Methodologies,"incentives, grants, funding, subsidies, financial support","الحوافز, المنح, التمويل, الدعم المالي, المبادرات","Identify available programs  
+Assess eligibility  
+Apply for incentives/grants  
+Utilize funds  
+Monitor benefits and compliance",,,
+12,Government Stakeholder Communication Mechanism,آلية التواصل مع الجهات الحكومية,Factories of the future Service Methodologies,"government communication, stakeholders, coordination, public sector, engagement","التواصل الحكومي, الجهات الحكومية, التنسيق, القطاع العام, التفاعل","Identify government stakeholders  
+Define communication channels → 
+Develop communication plan → 
+Execute coordination → 
+Monitor and follow-up",,,
+13,Employee Support System,منظومة دعم الموظف ,Factories of the future Service Methodologies,"employee support, HR services, engagement, well-being, retention","دعم الموظف, خدمات الموارد البشرية, التفاعل, الرفاه, الاحتفاظ","Identify employee needs  
+Design support services  
+Implement programs  
+Monitor engagement  
+Improve continuously",,,
+14,Strategic Communication,التواصل الاستراتيجي ,Factories of the future Service Methodologies,"strategic communication, messaging, stakeholders, alignment, engagement","التواصل الاستراتيجي, الرسائل, أصحاب المصلحة, المواءمة, التفاعل","Define communication objectives  
+Identify stakeholders  
+Develop key messages  
+Select channels  
+Execute and monitor",,,
+1,Project Initiation Preparation,التجهيز لإطلاق المشروع,Industrial and Logistic Excellence Service Methodologies,"project initiation, kickoff, planning, scope, stakeholders","إطلاق المشروع, التهيئة, التخطيط, النطاق, أصحاب المصلحة","Define project scope 
+ Identify stakeholders  
+Develop initial plan  
+Secure approvals  
+Conduct kickoff",,,
+2,Project Management (PMI Methodology),إدارة المشروع PMI,Industrial and Logistic Excellence Service Methodologies,"PMI, project management",إدارة المشاريع,"Initiate  
+Plan  
+Execute  
+Monitor  
+Close",,,
+3,Stakeholder Management Approach , إدارة أصحاب المصلحة,Industrial and Logistic Excellence Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+4,Data Collection and Analysis,جمع وتحليل البيانات ,Industrial and Logistic Excellence Service Methodologies,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+5,Financial Performance Analysis,تحليل الأداء المالي,Industrial and Logistic Excellence Service Methodologies,"financial analysis, performance, revenue, cost, profitability","التحليل المالي, الأداء المالي, الإيرادات, التكاليف, الربحية","Collect financial data  
+Analyze revenue and costs  
+Evaluate performance  
+Identify trends  
+Recommend actions",,,
+6,Product Analysis,تحليل المنتج ,Industrial and Logistic Excellence Service Methodologies,"product analysis, features, market fit, performance, value proposition","تحليل المنتج, الخصائص, ملاءمة السوق, الأداء, القيمة","Define product scope 
+ Analyze features  
+Assess market fit  
+Evaluate performance  
+Identify improvements",,,
+7,Waste Identification,تحديد مواطن الهدر,Industrial and Logistic Excellence Service Methodologies,"waste identification, inefficiency, lean, non-value activities, process analysis","تحديد الهدر, عدم الكفاءة, الأنشطة غير ذات القيمة, التحليل, العمليات","Map processes 
+Identify non-value activities 
+Classify waste types 
+Quantify impact  
+Document findings",,,
+8,Value Stream Mapping (VSM),تحليل تدفق القيمة ,Industrial and Logistic Excellence Service Methodologies,"value stream mapping, VSM, lean, process flow, waste reduction","تدفق القيمة, VSM, العمليات, الهدر, التحسين","Map current process 
+ Identify value vs non-value steps  
+Analyze flow 
+Eliminate waste  
+Design future state",,,
+9,Workshop Management ,إدارة ورش العمل ,Industrial and Logistic Excellence Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+11,Benchmarking,القياس المعيارية وأفضل الممارسات,Industrial and Logistic Excellence Service Methodologies,"benchmarking, best practice",أفضل الممارسات,"Select benchmark 
+Compare 
+Identify gaps 
+Apply",,,
+12,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Industrial and Logistic Excellence Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+13,Waste Identification,تحديد مواطن الهدر,Industrial and Logistic Excellence Service Methodologies,"waste identification, inefficiency, lean, non-value activities, process analysis","تحديد الهدر, عدم الكفاءة, الأنشطة غير ذات القيمة, التحليل, العمليات","Map processes 
+Identify non-value activities 
+Classify waste types 
+Quantify impact  
+Document findings",,,
+14,Daily Direction Setting (DDS) System,نظام التوجيه القيادي DDS,Industrial and Logistic Excellence Service Methodologies,"DDS, daily management, alignment","التوجيه اليومي, متابعة يومية","Set priorities
+Review progress
+Align team
+Track actions",,,
+15,PDCA Continuous Improvement,منهجية التحسين المستمر ,Industrial and Logistic Excellence Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+16,Organizational Performance Model,نموذج إداء المنظمة ,Industrial and Logistic Excellence Service Methodologies,"performance model, organizational performance, KPIs, effectiveness, strategy","أداء المنظمة, نموذج الأداء, مؤشرات الأداء, الفعالية, الاستراتيجية","Define performance dimensions  
+Set KPIs  
+Measure performance  
+Analyze results  
+Improve outcomes",,,
+17,Strategic and Leadership Guidance System SDDS,منظومة التوجيه الاستراتيجي والقيادي,Industrial and Logistic Excellence Service Methodologies,"SDDS, strategic guidance, leadership alignment, governance, decision support","التوجيه الاستراتيجي, القيادة, المواءمة, الحوكمة, دعم القرار","Define strategic priorities  
+Align leadership  
+Establish guidance mechanisms  
+Communicate direction  
+Monitor execution",,,
+18-19,Waste Identification,تحديد مواطن الهدر,Industrial and Logistic Excellence Service Methodologies,"waste identification, inefficiency, lean, non-value activities, process analysis","تحديد الهدر, عدم الكفاءة, الأنشطة غير ذات القيمة, التحليل, العمليات","Map processes 
+Identify non-value activities 
+Classify waste types 
+Quantify impact  
+Document findings",,,
+20,Gap Analysis and root cause identification,تحليل الفجوات وتحديد الأسباب الجذرية,Industrial and Logistic Excellence Service Methodologies,"gap analysis, root cause, problem diagnosis, performance gaps, analysis","تحليل الفجوات, الأسباب الجذرية, تشخيص المشاكل, فجوات الأداء, تحلي","Define desired state  
+Assess current state  
+Identify gaps  
+Analyze root causes  
+Recommend solutions",,,
+22,Total Productive Maintenance (TPM / OEE),نظام الفاعلية الكلية للمعدات ,Industrial and Logistic Excellence Service Methodologies,"TPM, OEE, maintenance, equipment efficiency, uptime, productivity","الصيانة الإنتاجية الشاملة, الفاعلية الكلية للمعدات, كفاءة المعدات, الجاهزية, الإنتاجية","Assess equipment performance  
+Measure OEE 
+ Identify losses 
+ Implement maintenance improvements  
+Monitor performance",,,
+23,Productivity (FTE) Framework ,حساب الإنتاجية ,Industrial and Logistic Excellence Service Methodologies,"productivity, FTE, efficiency, workforce, performance","الإنتاجية, FTE, الكفاءة, القوى العاملة, الأداء","Define output metrics 
+ Calculate FTE 
+ Measure productivity  
+Compare benchmarks  
+Identify improvements",,,
+24-25,PDCA Continuous Improvement,منهجية التحسين المستمر ,Industrial and Logistic Excellence Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+26,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Industrial and Logistic Excellence Service Methodologies,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+27,Comprehensive Problem Solving,حل المشكلات الشاملة,Industrial and Logistic Excellence Service Methodologies,"problem solving, root cause analysis, troubleshooting, issue resolution, analysis","حل المشكلات, تحليل السبب الجذري, معالجة المشاكل, تحليل, حلول","Define problem 
+Analyze causes 
+Identify root cause 
+Develop solutions 
+ Implement and validate",,,
+28,Master Plan Tool,أداة الخطة الرئيسية ,Industrial and Logistic Excellence Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+29,Feasibility Study ,دراسة الجدوى,Industrial and Logistic Excellence Service Methodologies,"feasibility, cost, benefit","دراسة الجدوى, التكلفة, العائد","Analyze costs 
+Evaluate benefits  
+Assess risks 
+Decide",,,
+30,Implementation Roadmap Design,بناء وتصميم خارطة طريق التنفيذ,Industrial and Logistic Excellence Service Methodologies,"roadmap, implementation, planning, timeline, milestones","خارطة الطريق, التنفيذ, التخطيط, الجدول الزمني, المراحل","Define objectives  
+Identify initiatives  
+Sequence activities  
+Set timeline and milestones  
+Assign responsibilities",,,
+31,Opportunity Realization System,منظومة تحقيق الفرص,Industrial and Logistic Excellence Service Methodologies,"opportunity realization, value capture, benefits tracking, initiatives, performance","تحقيق الفرص, تعظيم القيمة, تتبع المنافع, المبادرات, الأداء","Identify opportunities  
+Evaluate value  
+Prioritize initiatives  
+Implement actions  
+Track realized benefits",,,
+33,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Industrial and Logistic Excellence Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+34,Full-Time Equivalent (FTE),معامل الدوام الكامل ,Industrial and Logistic Excellence Service Methodologies,"FTE, workforce, staffing, capacity, resource planning","معامل الدوام الكامل, القوى العاملة, التوظيف, السعة, تخطيط الموارد","Define workload  
+Calculate required hours  
+Convert to FTE  
+Compare with current staffing  
+Adjust workforce plan",,,
+35,Optimal Workforce Assessment for Operations,دراسة القوى العاملة الأمثل للعمليات ,Industrial and Logistic Excellence Service Methodologies,"workforce assessment, staffing, capacity planning, operations, FTE","تقييم القوى العاملة, التوظيف, تخطيط السعة, العمليات, FTE","Analyze workload  
+Assess current staffing  
+Calculate optimal workforce 
+ Identify gaps  
+Recommend adjustments",,,
+36,SMED Framework ,إطار SMED (تقليل زمن الإعداد),Industrial and Logistic Excellence Service Methodologies,"SMED, setup time reduction, lean, efficiency, manufacturing","SMED, تقليل زمن الإعداد, الكفاءة, التصنيع, التحسين","Analyze current setup  
+Separate internal vs external tasks  
+Convert internal to external  
+Streamline steps  
+Reduce setup time",,,
+37,WPI Framework ,إطار WPI,Industrial and Logistic Excellence Service Methodologies,"WPI, workforce productivity, performance improvement, efficiency, optimization","إطار WPI, إنتاجية القوى العاملة, تحسين الأداء, الكفاءة, التحسين","Define productivity metrics 
+ Assess current performance 
+ Identify gaps 
+ Implement improvement initiatives  
+Monitor results",,,
+38,Skills Improvement Framework ,إطار تطوير المهارات,Industrial and Logistic Excellence Service Methodologies,"skills improvement, upskilling, training, capability development, workforce","تطوير المهارات, رفع المهارات, التدريب, تطوير القدرات, القوى العاملة","Assess current skills  
+Identify skill gaps  
+Design training programs  
+Implement training  
+Evaluate improvement",,,
+39,S&OP Framework ,التخطيط للمبيعات والعمليات,Industrial and Logistic Excellence Service Methodologies,"S&OP, demand planning, supply planning, forecasting, alignment","التخطيط للمبيعات والعمليات, تخطيط الطلب, تخطيط العرض, التنبؤ, المواءمة","Forecast demand  
+Align supply plan  
+Balance demand vs supply  
+Review in S&OP meetings  
+Finalize execution plan",,,
+40,Productivity (FTE) Framework ,حساب الإنتاجية ,Industrial and Logistic Excellence Service Methodologies,"productivity, FTE, efficiency, workforce, performance","الإنتاجية, FTE, الكفاءة, القوى العاملة, الأداء","Define output metrics 
+ Calculate FTE 
+ Measure productivity  
+Compare benchmarks  
+Identify improvements",,,
+41,Staff to Demand Framework ,إطار مواءمة الموارد البشرية مع الطلب,Industrial and Logistic Excellence Service Methodologies,"staffing, demand planning, workforce alignment, capacity, resource planning","مواءمة الموارد البشرية مع الطلب, التوظيف, تخطيط الطلب, السعة, الموارد","Analyze demand  
+Assess current staffing  
+Align workforce with demand  
+Identify gaps  
+Optimize staffing levels",,,
+42,IMS Framework ,إطار نظام الإدارة المتكامل,Industrial and Logistic Excellence Service Methodologies,"IMS, integrated management system, quality, compliance, ISO, governance","نظام الإدارة المتكامل, IMS, الجودة, الامتثال, الأيزو, الحوكمة","Define management systems scope 
+ Integrate standards (e.g., ISO)  
+Align processes and policies  
+Implement controls  
+Monitor and improve",,,
+43,MU (Material Utilization),إطار كفاءة استخدام المواد,Industrial and Logistic Excellence Service Methodologies,"material utilization, efficiency, waste reduction, resources, optimization","كفاءة استخدام المواد, الاستغلال الأمثل, تقليل الهدر, الموارد, التحسين","Analyze material usage 
+ Identify inefficiencies  
+Optimize allocation  
+Reduce waste 
+ Monitor performance",,,
+44,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Industrial and Logistic Excellence Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+45,Steps to Build Operational KPIs Library,خطوات بناء مكتبة مؤشرات الأداء التشغيلية ,Industrial and Logistic Excellence Service Methodologies,"KPI library, operational KPIs, metrics, performance management, standardization","مكتبة مؤشرات الأداء, مؤشرات تشغيلية, القياس, إدارة الأداء, التوحيد","Identify operational areas  
+Define KPIs 
+Standardize definitions  
+Assign owners  
+Build and maintain KPI library",,,
+47,Excellence Model Implementation Steps,خطوات نموذج إداء المنظمة المتميز ,Industrial and Logistic Excellence Service Methodologies,"excellence model, organizational excellence, maturity, performance improvement","التميز المؤسسي, نموذج التميز, النضج, تحسين الأداء, EFQM","Assess current state 
+ Identify gaps  
+Develop improvement plan 
+ Implement initiatives
+Monitor and sustain excellence",,,
+48,Workshop Management ,إدارة ورش العمل ,Industrial and Logistic Excellence Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+50,Skills Matrix,مصفوفة المهارات,Strategy Management Service Methodologies,"skills matrix, competencies, capability mapping, workforce, assessment","مصفوفة المهارات, الجدارات, توزيع المهارات, القوى العاملة, التقييم","Identify roles  
+List required skills  
+Assess current skill levels  
+Map gaps  
+Plan development",,,
+52,Capability and Skill Development ,تطوير القدرات والمهارات ,Industrial and Logistic Excellence Service Methodologies,"capability development, skills, training, upskilling, workforce development","تطوير القدرات, المهارات, التدريب, رفع المهارات, تطوير الكوادر","Assess current skills  
+Identify gaps  
+Design development programs  
+Deliver training  
+Evaluate effectiveness",,,
+54,Knowledge Transfer,نقل المعرفة,Industrial and Logistic Excellence Service Methodologies,"knowledge transfer, handover, documentation, training, capability building","نقل المعرفة, التسليم, التوثيق, التدريب, بناء القدرات","Identify knowledge areas  
+Document processes  
+Conduct training sessions 
+ Transfer ownership  
+Monitor knowledge retention",,,
+55,Implementation & Knowledge Transfer,التطبيق ونقل المعرفة,Industrial and Logistic Excellence Service Methodologies,"implementation, knowledge transfer, handover, capability building, training","التنفيذ, نقل المعرفة, التسليم, بناء القدرات, التدريب","Develop implementation plan  
+Execute activities  
+Conduct training sessions  
+Transfer knowledge to team  
+Monitor adoption",,,
+56,Leadership Development,تأهيل قادة الفرق,Industrial and Logistic Excellence Service Methodologies,"leadership development, training, coaching, skills, management","تطوير القيادات, تدريب, تأهيل, مهارات قيادية, الإدارة","Assess leadership capabilities  
+Identify development needs  
+Design programs  
+Deliver training/coaching 
+ Evaluate effectiveness",,,
+57,Lessons Learned,الدروس المستفادة ,Industrial and Logistic Excellence Service Methodologies,"lessons learned, retrospective, knowledge capture, improvement, feedback","الدروس المستفادة, المراجعة, استخلاص المعرفة, التحسين, التغذية الراجعة","Collect insights  
+Document lessons  
+Analyze outcomes  
+Share knowledge  
+Apply improvements",,,
+58,Change Management Implementation,إدارة التغيير,Industrial and Logistic Excellence Service Methodologies,"change management, transformation, adoption, communication, stakeholders","إدارة التغيير, التحول, التبني, التواصل, أصحاب المصلحة","Assess readiness  
+Define change plan  
+Communicate changes 
+ Implement actions  
+Monitor adoption",,,
+60-67,Operational Excellence,التميز التشغيلي ,Industrial and Logistic Excellence Service Methodologies,"operational excellence, efficiency, performance, optimization, continuous improvement","التميز التشغيلي, الكفاءة, الأداء, التحسين, التطوير المستمر","Define performance standards  
+Analyze operations 
+ Identify improvements  
+Implement best practices  
+Monitor and sustain",,,
+1,Organizational Structure Methodologies,منهجيات الهيكل التنظيمي,Organizational Transformation Service Methodologies,"organizational structure, org design, hierarchy, roles, governance","الهيكل التنظيمي, تصميم المنظمة, الهيكل, الأدوار, الحوكمة","Define organizational objectives  
+Design structure 
+Define roles and reporting lines  
+Align governance 
+ Implement and review",,,
+2-3,Workforce Planning ,تخطيط القوى العاملة,Organizational Transformation Service Methodologies,"workforce planning, staffing, capacity planning, demand forecasting, resource allocation","تخطيط القوى العاملة, التوظيف, تخطيط السعة, التنبؤ بالطلب, توزيع الموارد","Forecast demand 
+ Assess current workforce 
+ Identify gaps  
+Develop staffing plan  
+Monitor and adjust",,,
+4,Communication & Engagement Management,إدارة التواصل والتفاعل,Organizational Transformation Service Methodologies,"communication, engagement, stakeholder engagement, messaging, alignment","التواصل, التفاعل, إشراك أصحاب المصلحة, الرسائل, المواءمة","Identify stakeholders  
+Define key messages  
+Select channels  
+Execute communication  
+Monitor engagement",,,
+5-21,Strategic Communication,التواصل الاستراتيجي ,Organizational Transformation Service Methodologies,"strategic communication, messaging, stakeholders, alignment, engagement","التواصل الاستراتيجي, الرسائل, أصحاب المصلحة, المواءمة, التفاعل","Define communication objectives  
+Identify stakeholders  
+Develop key messages  
+Select channels  
+Execute and monitor",,,
+18,Master Plan Tool,أداة الخطة الرئيسية ,Organizational Transformation Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+22-27,Corporate Communication Strategy Development & Activation,تطوير وتفعيل استراتيجيات التواصل المؤسسي,Organizational Transformation Service Methodologies,"communication strategy, corporate communication, messaging, stakeholders, engagement","التواصل المؤسسي, استراتيجية التواصل, الرسائل, أصحاب المصلحة, التفاعل","Define communication objectives 
+Identify stakeholders  
+Develop messaging  
+Select channels  
+Execute and monitor",,,
+28-36,Transition & Workforce Placement Management,إدارة الانتقال والتسكين,Organizational Transformation Service Methodologies,"workforce transition, placement, restructuring, redeployment, HR transformation","إدارة الانتقال, التسكين, إعادة توزيع الموظفين, إعادة الهيكلة, التحول المؤسسي","Assess workforce structure 
+ Identify transition needs 
+ Define placement plan 
+ Execute redeployment 
+ Monitor stabilization",,,
+37,Stakeholder Identification Methodology,منهجية تعيين أصحاب المصلحة,Organizational Transformation Service Methodologies,"stakeholder identification, stakeholders, mapping, analysis, engagement","تحديد أصحاب المصلحة, الجهات ذات العلاقة, التحليل, التصنيف, التفاعل","Define scope  
+Identify stakeholders  
+Categorize groups  
+Document stakeholders  
+Validate with team",,,
+38,Workforce Transition & Placement,إدارة الانتقال والتسكين لمنسوبي الجهة,Organizational Transformation Service Methodologies,"workforce transition, employee placement, redeployment, restructuring, HR planning","انتقال القوى العاملة, التسكين, إعادة توزيع الموظفين, إعادة الهيكلة, تخطيط الموارد البشرية","Assess workforce impact 
+ Identify roles and gaps  
+Develop placement plan  
+Execute redeployment  
+Monitor transition stability",,,
+39,Implementation & Knowledge Transfer,التطبيق ونقل المعرفة,Organizational Transformation Service Methodologies,"implementation, knowledge transfer, handover, capability building, training","التنفيذ, نقل المعرفة, التسليم, بناء القدرات, التدريب","Develop implementation plan  
+Execute activities  
+Conduct training sessions  
+Transfer knowledge to team  
+Monitor adoption",,,
+40,Change Management Implementation,إدارة التغيير,Organizational Transformation Service Methodologies,"change management, transformation, adoption, communication, stakeholders","إدارة التغيير, التحول, التبني, التواصل, أصحاب المصلحة","Assess readiness  
+Define change plan  
+Communicate changes 
+ Implement actions  
+Monitor adoption",,,
+41,Organizational Readiness Assessment,قياس جاهزية المنظمة,Organizational Transformation Service Methodologies,"readiness assessment, change readiness, capability, transformation, evaluation","جاهزية المنظمة, تقييم الجاهزية, القدرات, التحول, التقييم","Define readiness criteria  
+Assess current capabilities 
+ Identify gaps  
+Evaluate readiness level 
+ Recommend actions",,,
+42,Prosci & Kotter Change Management Methodology,منهجية بروساي وكوتر لإدارة التغيير,Organizational Transformation Service Methodologies,"Prosci, Kotter, change management, ADKAR, transformation, leadership","بروساي, كوتر, إدارة التغيير, ADKAR, التحول, القيادة","Assess readiness 
+Build leadership coalition  
+Create vision  
+Apply ADKAR (Awareness, Desire, Knowledge, Ability, Reinforcement)  
+Monitor adoption and sustain change",,,
+43-50,Detailed Change Management Process,عملية إدارة التغيير التفصيلية,Organizational Transformation Service Methodologies,"change management, transformation, adoption, change process, implementation","إدارة التغيير, التحول, التبني, عملية التغيير, التنفيذ","Assess impact  
+Define change plan  
+Engage stakeholders  
+Execute change activities  
+Monitor adoption and adjust",,,
+2,Data Collection and Analysis,جمع وتحليل البيانات , Local Content Service Methodologies,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+3,Data Collection and Analysis,جمع وتحليل البيانات , Local Content Service Methodologies,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+4,Project Management (PMI Methodology),إدارة المشروع PMI, Local Content Service Methodologies,"PMI, project management",إدارة المشاريع,"Initiate  
+Plan  
+Execute  
+Monitor  
+Close",,,
+5,SWOT Analysis,تحليل SWOT, Local Content Service Methodologies,"SWOT, strengths, weaknesses, opportunities, threats, strategic analysis","تحليل SWOT, نقاط القوة, نقاط الضعف, الفرص, التهديدات, التحليل الاستراتيجي","Identify strengths 
+ Identify weaknesses 
+ Identify opportunities  
+Identify threats  
+Develop strategic actions",,,
+6,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء, Local Content Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+7,Master Plan Tool,أداة الخطة الرئيسية , Local Content Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+9,PMO Types,أنواع مكاتب إدارة المشاريع, Local Content Service Methodologies,"PMO types, structure, governance","أنواع PMO, هيكلة المشاريع, الحوكمة","Identify needs 
+Select PMO type
+Define roles
+Implement",,,
+10,PMO Services,خدمات مكتب إدارة المشاريع, Local Content Service Methodologies,"PMO, project support, governance","مكتب المشاريع, إدارة المشاريع, دعم المشاريع","Define services
+Support projects
+Track progress
+Report",,,
+11,Total Operating Model ,النموذج التشغيلي الشامل, Local Content Service Methodologies,"operating model, organization, processes","نموذج تشغيلي, الهيكلة, العمليات","Define strategy 
+Design structure
+Define processes
+Align governance",,,
+12,Define Job Task Mechanism,آلية تحديد المهام الوظيفية, Local Content Service Methodologies,"job tasks, roles","المهام, الوظائف","Define roles 
+Assign tasks 
+Validate",,,
+13,Policy Building ,بناء السياسات, Local Content Service Methodologies,"policy, governance, framework","السياسات, الحوكمة, الإطار التنظيمي","Identify need
+Draft policy 
+Review
+Approve 
+Implement",,,
+14,Process Mapping,رسم العمليات , Local Content Service Methodologies,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+15,Work Procedures Development ,تطويرإجراءات العمل, Local Content Service Methodologies,"procedures, development",تطوير الإجراءات,"Define  
+Design 
+Document 
+Implement",,,
+16,Governance Requirements Model,نموذج متطلبات الحوكمة , Local Content Service Methodologies,"governance, requirements, compliance","الحوكمة, المتطلبات","Define requirement
+ Align
+Implement
+Monitor",,,
+17,Governance Operating Model,نموذج تشغيل الحوكمة , Local Content Service Methodologies,"governance, operating model, decision rights, structure, accountability","الحوكمة, نموذج التشغيل, صلاحيات القرار, الهيكلة, المساءلة","Define governance structure  
+Assign decision rights  
+Establish committees  
+Define processes  
+Monitor effectiveness",,,
+18,Operational Governance Model,نموذج الحوكمة التشغيلية , Local Content Service Methodologies,"governance, operations",الحوكمة التشغيلية,"Define structure  
+Assign roles  
+Define decisions",,,
+19,Process Mapping,رسم العمليات , Local Content Service Methodologies,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+20,Comprehensive Problem Solving,حل المشكلات الشاملة, Local Content Service Methodologies,"problem solving, root cause analysis, troubleshooting, issue resolution, analysis","حل المشكلات, تحليل السبب الجذري, معالجة المشاكل, تحليل, حلول","Define problem 
+Analyze causes 
+Identify root cause 
+Develop solutions 
+ Implement and validate",,,
+21,Gap Analysis and root cause identification,تحليل الفجوات وتحديد الأسباب الجذرية, Local Content Service Methodologies,"gap analysis, root cause, problem diagnosis, performance gaps, analysis","تحليل الفجوات, الأسباب الجذرية, تشخيص المشاكل, فجوات الأداء, تحلي","Define desired state  
+Assess current state  
+Identify gaps  
+Analyze root causes  
+Recommend solutions",,,
+22,Process Optimization,تحسين إجراءات العمل , Local Content Service Methodologies,"process optimization, efficiency, workflow improvement, cost reduction, performance","تحسين العمليات, الكفاءة, تطوير سير العمل, خفض التكاليف, الأداء","Analyze current process 
+ Identify inefficiencies  
+Redesign workflow 
+ Implement improvements  
+Monitor results",,,
+23,Work Procedures Development ,تطويرإجراءات العمل, Local Content Service Methodologies,"procedures, development",تطوير الإجراءات,"Define  
+Design 
+Document 
+Implement",,,
+24,PDCA Continuous Improvement,منهجية التحسين المستمر , Local Content Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+25,Stakeholder Management Methodology,منهجية إدارة الجهات ذات العلاقة, Local Content Service Methodologies,"stakeholder, engagement, communication","أصحاب المصلحة, التواصل, التفاعل","Identify
+ Analyze
+Plan engagement 
+Execute
+Monitor",,,
+26,Day One Ownership DOO,تمكين الملكية من اليوم الأول, Local Content Service Methodologies,"ownership, accountability, responsibility, empowerment, governance","الملكية, المساءلة, المسؤولية, التمكين, الحوكمة","Define ownership 
+Assign responsibilities  
+Empower teams  
+Monitor accountability  
+Reinforce ownership",,,
+27,Workshop Management ,إدارة ورش العمل , Local Content Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+28,Workshop design,تصميم ورش العمل, Local Content Service Methodologies,"workshop, facilitation, design","ورش العمل, تصميم, التيسير","Define objective
+Design agenda
+Prepare materials
+Facilitate",,,
+29,Data Collection and Analysis,جمع وتحليل البيانات , Local Content Service Methodologies,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+30,Stakeholder Mapping,تحليل أصحاب المصلحة, Local Content Service Methodologies,"mapping, stakeholders",تحليل أصحاب المصلحة,"Identify  
+Classify  
+Prioritize",,,
+31,Project Management (PMI Methodology),إدارة المشروع PMI, Local Content Service Methodologies,"PMI, project management",إدارة المشاريع,"Initiate  
+Plan  
+Execute  
+Monitor  
+Close",,,
+32,SWOT Analysis,تحليل SWOT, Local Content Service Methodologies,"SWOT, strengths, weaknesses, opportunities, threats, strategic analysis","تحليل SWOT, نقاط القوة, نقاط الضعف, الفرص, التهديدات, التحليل الاستراتيجي","Identify strengths 
+ Identify weaknesses 
+ Identify opportunities  
+Identify threats  
+Develop strategic actions",,,
+34,Process Mapping,رسم العمليات , Local Content Service Methodologies,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+35,Comprehensive Problem Solving,حل المشكلات الشاملة, Local Content Service Methodologies,"problem solving, root cause analysis, troubleshooting, issue resolution, analysis","حل المشكلات, تحليل السبب الجذري, معالجة المشاكل, تحليل, حلول","Define problem 
+Analyze causes 
+Identify root cause 
+Develop solutions 
+ Implement and validate",,,
+36,Gap Analysis and root cause identification,تحليل الفجوات وتحديد الأسباب الجذرية, Local Content Service Methodologies,"gap analysis, root cause, problem diagnosis, performance gaps, analysis","تحليل الفجوات, الأسباب الجذرية, تشخيص المشاكل, فجوات الأداء, تحلي","Define desired state  
+Assess current state  
+Identify gaps  
+Analyze root causes  
+Recommend solutions",,,
+37,Process Optimization,تحسين إجراءات العمل , Local Content Service Methodologies,"process optimization, efficiency, workflow improvement, cost reduction, performance","تحسين العمليات, الكفاءة, تطوير سير العمل, خفض التكاليف, الأداء","Analyze current process 
+ Identify inefficiencies  
+Redesign workflow 
+ Implement improvements  
+Monitor results",,,
+38,Work Procedures Development ,تطويرإجراءات العمل, Local Content Service Methodologies,"procedures, development",تطوير الإجراءات,"Define  
+Design 
+Document 
+Implement",,,
+39,PDCA Continuous Improvement,منهجية التحسين المستمر , Local Content Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+40,Stakeholder Management Methodology,منهجية إدارة الجهات ذات العلاقة, Local Content Service Methodologies,"stakeholder, engagement, communication","أصحاب المصلحة, التواصل, التفاعل","Identify
+ Analyze
+Plan engagement 
+Execute
+Monitor",,,
+41,Day One Ownership DOO,تمكين الملكية من اليوم الأول, Local Content Service Methodologies,"ownership, accountability, responsibility, empowerment, governance","الملكية, المساءلة, المسؤولية, التمكين, الحوكمة","Define ownership 
+Assign responsibilities  
+Empower teams  
+Monitor accountability  
+Reinforce ownership",,,
+42,Workshop Management ,إدارة ورش العمل , Local Content Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+43,Workshop design,تصميم ورش العمل, Local Content Service Methodologies,"workshop, facilitation, design","ورش العمل, تصميم, التيسير","Define objective
+Design agenda
+Prepare materials
+Facilitate",,,
+44,Data Collection and Analysis,جمع وتحليل البيانات , Local Content Service Methodologies,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+45,Stakeholder Mapping,تحليل أصحاب المصلحة, Local Content Service Methodologies,"mapping, stakeholders",تحليل أصحاب المصلحة,"Identify  
+Classify  
+Prioritize",,,
+46,Project Management (PMI Methodology),إدارة المشروع PMI, Local Content Service Methodologies,"PMI, project management",إدارة المشاريع,"Initiate  
+Plan  
+Execute  
+Monitor  
+Close",,,
+47,SWOT Analysis,تحليل SWOT, Local Content Service Methodologies,"SWOT, strengths, weaknesses, opportunities, threats, strategic analysis","تحليل SWOT, نقاط القوة, نقاط الضعف, الفرص, التهديدات, التحليل الاستراتيجي","Identify strengths 
+ Identify weaknesses 
+ Identify opportunities  
+Identify threats  
+Develop strategic actions",,,
+1,Day One Ownership DOO,تمكين الملكية من اليوم الأول,Expenditure & Projects Efficiency Service Methodologies,"ownership, accountability, responsibility, empowerment, governance","الملكية, المساءلة, المسؤولية, التمكين, الحوكمة","Define ownership 
+Assign responsibilities  
+Empower teams  
+Monitor accountability  
+Reinforce ownership",,,
+2,Relationship & Collaboration Management System,نظام إدارة العلاقة والتشاركية,Expenditure & Projects Efficiency Service Methodologies,"collaboration, relationship management, coordination, stakeholders, teamwork","إدارة العلاقات, التشاركية, التنسيق, أصحاب المصلحة, العمل الجماعي","Identify stakeholders 
+ Define collaboration model  
+Establish communication channels 
+ Implement coordination mechanisms  
+Monitor and improve collaboration",,,
+3,Daily Direction Setting (DDS) System,نظام التوجيه القيادي DDS,Expenditure & Projects Efficiency Service Methodologies,"DDS, daily management, alignment","التوجيه اليومي, متابعة يومية","Set priorities
+Review progress
+Align team
+Track actions",,,
+4,Stakeholder Identification Methodology,منهجية تعيين أصحاب المصلحة,Expenditure & Projects Efficiency Service Methodologies,"stakeholder identification, stakeholders, mapping, analysis, engagement","تحديد أصحاب المصلحة, الجهات ذات العلاقة, التحليل, التصنيف, التفاعل","Define scope  
+Identify stakeholders  
+Categorize groups  
+Document stakeholders  
+Validate with team",,,
+5,Master Plan Tool,أداة الخطة الرئيسية ,Expenditure & Projects Efficiency Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+6,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Expenditure & Projects Efficiency Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+7,PDCA Continuous Improvement,منهجية التحسين المستمر ,Expenditure & Projects Efficiency Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+8,Opportunity Realization System,منظومة تحقيق الفرص,Expenditure & Projects Efficiency Service Methodologies,"opportunity realization, value capture, benefits tracking, initiatives, performance","تحقيق الفرص, تعظيم القيمة, تتبع المنافع, المبادرات, الأداء","Identify opportunities  
+Evaluate value  
+Prioritize initiatives  
+Implement actions  
+Track realized benefits",,,
+9-11,Operating Expenditure Review Mechanism,آلية مراجعة حاويات الإنفاق التشغيلية,Expenditure & Projects Efficiency Service Methodologies,"operating expenditure, cost review, cost optimization, budget, efficiency","الإنفاق التشغيلي, مراجعة التكاليف, تحسين التكاليف, الميزانية, الكفاءة","Collect expenditure data 
+ Analyze cost categories 
+ Identify saving opportunities  
+Validate with stakeholders  
+Implement cost actions",,,
+12,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Expenditure & Projects Efficiency Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+13,Operating Expenditure Review Report Structuring,هيكلة تقرير مراجعة حاوية الانفاق,Expenditure & Projects Efficiency Service Methodologies,"reporting, expenditure, cost analysis, report structure, financial reporting","التقارير, الإنفاق, تحليل التكاليف, هيكلة التقرير, التقارير المالية","Define report structure  
+Organize cost data  
+Analyze key insights 
+ Develop visuals 
+ Present findings",,,
+14-15,Waste Elimination Stages,مراحل إزالة مواطن الهدر ,Expenditure & Projects Efficiency Service Methodologies,"waste elimination, lean, efficiency, process improvement, optimization","إزالة الهدر, الكفاءة, تحسين العمليات, التحسين, الإنتاج الرشيق","Identify waste 
+ Analyze root causes 
+Eliminate waste sources 
+Optimize process  
+Monitor sustainability",,,
+16,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Expenditure & Projects Efficiency Service Methodologies,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+17,Comprehensive Problem Solving,حل المشكلات الشاملة,Expenditure & Projects Efficiency Service Methodologies,"problem solving, root cause analysis, troubleshooting, issue resolution, analysis","حل المشكلات, تحليل السبب الجذري, معالجة المشاكل, تحليل, حلول","Define problem 
+Analyze causes 
+Identify root cause 
+Develop solutions 
+ Implement and validate",,,
+18,Gap Analysis and root cause identification,تحليل الفجوات وتحديد الأسباب الجذرية,Expenditure & Projects Efficiency Service Methodologies,"gap analysis, root cause, problem diagnosis, performance gaps, analysis","تحليل الفجوات, الأسباب الجذرية, تشخيص المشاكل, فجوات الأداء, تحلي","Define desired state  
+Assess current state  
+Identify gaps  
+Analyze root causes  
+Recommend solutions",,,
+19,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Expenditure & Projects Efficiency Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+20,Master Plan Tool,أداة الخطة الرئيسية ,Expenditure & Projects Efficiency Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+21,PDCA Continuous Improvement,منهجية التحسين المستمر ,Expenditure & Projects Efficiency Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+22,Expenditure & Contracts Data Cube Development Methodology,منهجية بناء مكعبات قواعد بيانات الإنفاق والعقود,Expenditure & Projects Efficiency Service Methodologies,"data cube, expenditure analysis, contracts, BI, analytics","مكعبات البيانات, تحليل الإنفاق, العقود, ذكاء الأعمال, التحليل","Define data sources 
+Design cube structure  
+Integrate datasets  
+Build and validate cube  
+Analyze insights",,,
+23,Category Strategy Development ,بناء استراتيجيات الفئات,Expenditure & Projects Efficiency Service Methodologies,"category strategy, procurement, spend analysis, sourcing, cost optimization","استراتيجيات الفئات, المشتريات, تحليل الإنفاق, التوريد, خفض التكاليف","Analyze spend data  
+Segment categories  
+Define strategy per category 
+ Identify sourcing approach  
+Implement and track savings",,,
+24,Internal Analysis Methodology,منهجية التحليل الداخلي,Expenditure & Projects Efficiency Service Methodologies,"internal analysis, capabilities, resources, performance, strengths","التحليل الداخلي, القدرات, الموارد, الأداء, نقاط القوة","Assess internal resources  
+Analyze capabilities  
+Evaluate performance 
+ Identify strengths and weaknesses 
+ Inform strategy",,,
+25,External Analysis Methodology,منهجية التحليل الخارجي,Expenditure & Projects Efficiency Service Methodologies,"external analysis, market analysis, environment, industry, trends","التحليل الخارجي, تحليل السوق, البيئة, الصناعة, الاتجاهات","Identify external factors  
+Analyze market and industry  
+Assess trends and risks  
+Identify opportunities  
+Integrate into strategy",,,
+26,Kraljic Matrix,مصفوفة Kraljic,Expenditure & Projects Efficiency Service Methodologies,"kraljic matrix, procurement segmentation, supply risk, profit impact, sourcing strategy","تصنيف المشتريات, مخاطر التوريد, تأثير الربحية, استراتيجية التوري","Identify items  
+Assess supply risk  
+Evaluate profit impact  
+Classify into quadrants  
+Define sourcing strategy",,,
+27,Value Levers,روافع القيمة,Expenditure & Projects Efficiency Service Methodologies,"value levers, cost optimization, revenue growth, efficiency, value creation","روافع القيمة, تحسين التكاليف, زيادة الإيرادات, الكفاءة, خلق القيمة","Identify value drivers 
+ Analyze impact  
+Prioritize levers 
+ Implement actions  
+Measure value realization",,,
+28,Governance Model Design Roadmap,خارطة الطريق لتصميم نموذج الحوكمة,Expenditure & Projects Efficiency Service Methodologies,"governance, roadmap, operating model, decision rights, structure","الحوكمة, خارطة الطريق, نموذج التشغيل, صلاحيات القرار, الهيكلة","Define governance model  
+Identify key components  
+Develop roadmap phases  
+Assign responsibilities  
+Implement and monito",,,
+29,Stakeholder Analysis,تحليل الجهات ذات العلاقة,Expenditure & Projects Efficiency Service Methodologies,"stakeholder analysis, stakeholders, influence, interest, mapping","تحليل أصحاب المصلحة, الجهات ذات العلاقة, التأثير, الاهتمام, التصنيف","Identify stakeholders  
+Analyze influence and interest  
+Categorize stakeholders  
+Define engagement approach  
+Monitor relationships",,,
+30,Master Plan Tool,أداة الخطة الرئيسية ,Expenditure & Projects Efficiency Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+31,Process Mapping,رسم العمليات ,Expenditure & Projects Efficiency Service Methodologies,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+32,Lessons Learned,الدروس المستفادة ,Expenditure & Projects Efficiency Service Methodologies,"lessons learned, retrospective, knowledge capture, improvement, feedback","الدروس المستفادة, المراجعة, استخلاص المعرفة, التحسين, التغذية الراجعة","Collect insights  
+Document lessons  
+Analyze outcomes  
+Share knowledge  
+Apply improvements",,,
+33,Work Procedures Development ,تطويرإجراءات العمل,Expenditure & Projects Efficiency Service Methodologies,"procedures, development",تطوير الإجراءات,"Define  
+Design 
+Document 
+Implement",,,
+34,Feasibility Study,دراسة الجدوى,Expenditure & Projects Efficiency Service Methodologies,"feasibility, cost, benefit","دراسة الجدوى, التكلفة, العائد","Analyze costs 
+Evaluate benefits  
+Assess risks 
+Decide",,,
+35,Business Model Methodology,منهجية نموذج الأعمال,Expenditure & Projects Efficiency Service Methodologies,"business model, value proposition, revenue model, customers, strategy","نموذج الأعمال, القيمة, الإيرادات, العملاء, الاستراتيجية","Define value proposition  
+Identify target customers  
+Design revenue model  
+Define cost structure  
+Validate model",,,
+36,Decision-Making Methodology,منهجية اتخاذ القرار ,Expenditure & Projects Efficiency Service Methodologies,"decision making, analysis, options, evaluation, criteria","اتخاذ القرار, تحليل, خيارات, تقييم, معايير","Define problem 
+ Identify options  
+Evaluate against criteria  
+Select decision 
+ Implement and review",,,
+37,Master Plan Tool,أداة الخطة الرئيسية ,Expenditure & Projects Efficiency Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+38-39,Procurement Guidelines Development Methodology,منهجية بناء أدلة الشراء ,Expenditure & Projects Efficiency Service Methodologies,"procurement, guidelines, sourcing, policies, purchasing","المشتريات, أدلة الشراء, التوريد, السياسات, الشراء","Define procurement needs 
+ Develop guidelines 
+ Align with policies 
+ Implement procedures  
+Monitor compliance",,,
+40,Process Mapping,رسم العمليات ,Expenditure & Projects Efficiency Service Methodologies,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+41,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Expenditure & Projects Efficiency Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+42,Daily Direction Setting (DDS) System,نظام التوجيه القيادي DDS,Expenditure & Projects Efficiency Service Methodologies,"DDS, daily management, alignment","التوجيه اليومي, متابعة يومية","Set priorities
+Review progress
+Align team
+Track actions",,,
+43,Lessons Learned,الدروس المستفادة ,Expenditure & Projects Efficiency Service Methodologies,"lessons learned, retrospective, knowledge capture, improvement, feedback","الدروس المستفادة, المراجعة, استخلاص المعرفة, التحسين, التغذية الراجعة","Collect insights  
+Document lessons  
+Analyze outcomes  
+Share knowledge  
+Apply improvements",,,
+44,PDCA Continuous Improvement,منهجية التحسين المستمر ,Expenditure & Projects Efficiency Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+1,Project Initiation Preparation,التجهيز لإطلاق المشروع,Organizational Excellence Service Methodologies,"project initiation, kickoff, planning, scope, stakeholders","إطلاق المشروع, التهيئة, التخطيط, النطاق, أصحاب المصلحة","Define project scope 
+ Identify stakeholders  
+Develop initial plan  
+Secure approvals  
+Conduct kickoff",,,
+2,Project Management (PMI Methodology),إدارة المشروع PMI,Organizational Excellence Service Methodologies,"PMI, project management",إدارة المشاريع,"Initiate  
+Plan  
+Execute  
+Monitor  
+Close",,,
+3,Data Collection and Analysis,جمع وتحليل البيانات ,Organizational Excellence Service Methodologies,"data collection, data analysis, insights, assessment","جمع البيانات, تحليل البيانات, تحليل, تقييم","Define data 
+Collect 
+Clean
+Analyze 
+Extract insights",,,
+4,Stakeholder Management Approach , إدارة أصحاب المصلحة,Organizational Excellence Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+5,Stakeholder Management Approach , إدارة أصحاب المصلحة,Organizational Excellence Service Methodologies,"stakeholder, engagement",أصحاب المصلحة,"Identify  
+Engage  
+Monitor",,,
+6,Organizational Health Index (OHI),مؤشر الثقافة المؤسسية OHI,Organizational Excellence Service Methodologies,"OHI, organizational health, culture, engagement, performance","الصحة المؤسسية, الثقافة المؤسسية, التفاعل, الأداء, OHI","Design assessment  
+Collect survey data  
+Analyze results  
+Identify improvement areas  
+Implement actions",,,
+7,Benchmarking,القياس المعيارية وأفضل الممارسات,Organizational Excellence Service Methodologies,"benchmarking, best practice",أفضل الممارسات,"Select benchmark 
+Compare 
+Identify gaps 
+Apply",,,
+8,Gap Identification and Improvement Opportunities,حصر الفجوات وتحديد الفرص التحسينية ,Organizational Excellence Service Methodologies,"gap, opportunities","فجوات, فرص","Identify 
+Analyze 
+Recommend",,,
+9,Implementation Priorities Matrix,مصفوفة أولويات التنفيذ,Organizational Excellence Service Methodologies,"prioritization, implementation, matrix, impact, effort","تحديد الأولويات, التنفيذ, مصفوفة, الأثر, الجهد","Define prioritization criteria  
+Assess initiatives (impact vs effort)  
+Plot on matrix  
+Rank priorities  
+Plan implementation",,,
+10,Strategic and Leadership Guidance System SDDS,منظومة التوجيه الاستراتيجي والقيادي,Organizational Excellence Service Methodologies,"SDDS, strategic guidance, leadership alignment, governance, decision support","التوجيه الاستراتيجي, القيادة, المواءمة, الحوكمة, دعم القرار","Define strategic priorities  
+Align leadership  
+Establish guidance mechanisms  
+Communicate direction  
+Monitor execution",,,
+11,Governance Operating Model,نموذج تشغيل الحوكمة ,Organizational Excellence Service Methodologies,"governance, operating model, decision rights, structure, accountability","الحوكمة, نموذج التشغيل, صلاحيات القرار, الهيكلة, المساءلة","Define governance structure  
+Assign decision rights  
+Establish committees  
+Define processes  
+Monitor effectiveness",,,
+12,Lessons Learned,الدروس المستفادة ,Organizational Excellence Service Methodologies,"lessons learned, retrospective, knowledge capture, improvement, feedback","الدروس المستفادة, المراجعة, استخلاص المعرفة, التحسين, التغذية الراجعة","Collect insights  
+Document lessons  
+Analyze outcomes  
+Share knowledge  
+Apply improvements",,,
+13,Master Plan Tool,أداة الخطة الرئيسية ,Organizational Excellence Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+14,Implementation Roadmap Design,بناء وتصميم خارطة طريق التنفيذ,Organizational Excellence Service Methodologies,"roadmap, implementation, planning, timeline, milestones","خارطة الطريق, التنفيذ, التخطيط, الجدول الزمني, المراحل","Define objectives  
+Identify initiatives  
+Sequence activities  
+Set timeline and milestones  
+Assign responsibilities",,,
+15,Internal Award Design Mechanism,ألية تصميم الجائزة الداخلية,Organizational Excellence Service Methodologies,"internal awards, recognition, incentives, employee engagement, performance rewards","الجوائز الداخلية, التقدير, الحوافز, تفاعل الموظفين, مكافآت الأداء","Define objectives  
+Set award criteria  
+Design categories  
+Establish evaluation process  
+Launch and monitor",,,
+16,OGSM Framework,OGSM منهجية,Organizational Excellence Service Methodologies,"OGSM, objectives, goals, strategies, measures, strategic planning","OGSM, الأهداف, الغايات, الاستراتيجيات, المؤشرات, التخطيط الاستراتيجي","Define objectives  
+Set goals  
+Develop strategies  
+Define measures 
+Track performance",,,
+17,Master Plan Tool,أداة الخطة الرئيسية ,Organizational Excellence Service Methodologies,"master plan, planning tool, strategy, roadmap, coordination","الخطة الرئيسية, أداة التخطيط, الاستراتيجية, خارطة الطريق, التنسيق","Define objectives 
+Identify initiatives  
+Structure plan  
+Align stakeholders 
+Monitor execution",,,
+18,Implementation Roadmap Design,بناء وتصميم خارطة طريق التنفيذ,Organizational Excellence Service Methodologies,"roadmap, implementation, planning, timeline, milestones","خارطة الطريق, التنفيذ, التخطيط, الجدول الزمني, المراحل","Define objectives  
+Identify initiatives  
+Sequence activities  
+Set timeline and milestones  
+Assign responsibilities",,,
+19,Development of Work Procedures Structure,تطويرهيكلية اجراءات العمل,Organizational Excellence Service Methodologies,"procedures, process structure, workflow design, standardization, documentation","هيكلة الإجراءات, إجراءات العمل, تصميم العمليات, التوحيد, التوثيق","Identify procedures  
+Define structure  
+Map workflow  
+Assign ownership  
+Document and standardize",,,
+20,Process Mapping,رسم العمليات ,Organizational Excellence Service Methodologies,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+21,Process Optimization,تحسين إجراءات العمل ,Organizational Excellence Service Methodologies,"process optimization, efficiency, workflow improvement, cost reduction, performance","تحسين العمليات, الكفاءة, تطوير سير العمل, خفض التكاليف, الأداء","Analyze current process 
+ Identify inefficiencies  
+Redesign workflow 
+ Implement improvements  
+Monitor results",,,
+22,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Organizational Excellence Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+23,Capability and Skill Development ,تطوير القدرات والمهارات ,Organizational Excellence Service Methodologies,"capability development, skills, training, upskilling, workforce development","تطوير القدرات, المهارات, التدريب, رفع المهارات, تطوير الكوادر","Assess current skills  
+Identify gaps  
+Design development programs  
+Deliver training  
+Evaluate effectiveness",,,
+24,Implementation & Knowledge Transfer,التطبيق ونقل المعرفة,Organizational Excellence Service Methodologies,"implementation, knowledge transfer, handover, capability building, training","التنفيذ, نقل المعرفة, التسليم, بناء القدرات, التدريب","Develop implementation plan  
+Execute activities  
+Conduct training sessions  
+Transfer knowledge to team  
+Monitor adoption",,,
+25,PDCA Continuous Improvement,منهجية التحسين المستمر ,Organizational Excellence Service Methodologies,"PDCA, improvement",التحسين المستمر,"Plan 
+Do  
+Check
+Act",,,
+26,Skills Matrix,مصفوفة المهارات,Organizational Excellence Service Methodologies,"skills matrix, competencies, capability mapping, workforce, assessment","مصفوفة المهارات, الجدارات, توزيع المهارات, القوى العاملة, التقييم","Identify roles  
+List required skills  
+Assess current skill levels  
+Map gaps  
+Plan development",,,
+27,Change Management Implementation,إدارة التغيير,Organizational Excellence Service Methodologies,"change management, transformation, adoption, communication, stakeholders","إدارة التغيير, التحول, التبني, التواصل, أصحاب المصلحة","Assess readiness  
+Define change plan  
+Communicate changes 
+ Implement actions  
+Monitor adoption",,,
+28,Organizational Excellence Capability Model,نموذج كفاءة التميز المؤسسي,Organizational Excellence Service Methodologies,"organizational excellence, capability model, maturity, performance, EFQM","التميز المؤسسي, نموذج القدرات, النضج, الأداء","Define capability areas 
+Assess maturity levels  
+Identify gaps  
+Develop improvement initiatives  
+Monitor progress",,,
+29,EFQM Certification Journey,رحلة الحصول على شهادة EFQM,Organizational Excellence Service Methodologies,"EFQM, excellence model, certification, maturity, assessment","التميز المؤسسي, EFQM, الشهادة, النضج, التقييم","Assess current maturity  
+Identify gaps 
+ Implement improvements  
+Apply for assessment  
+Achieve certification",,,
+30,IMS Framework ,إطار نظام الإدارة المتكامل,Organizational Excellence Service Methodologies,"IMS, integrated management system, quality, compliance, ISO, governance","نظام الإدارة المتكامل, IMS, الجودة, الامتثال, الأيزو, الحوكمة","Define management systems scope 
+ Integrate standards (e.g., ISO)  
+Align processes and policies  
+Implement controls  
+Monitor and improve",,,
+31,Organizational Tool Maturity Assessment,قياس مستوى الأداة المؤسسي,Organizational Excellence Service Methodologies,"tool maturity, assessment, capability, system evaluation, performance","نضج الأدوات, تقييم, القدرات, تقييم الأنظمة, الأداء","Define assessment criteria  
+Evaluate tool usage  
+Score maturity level 
+ Identify",,,
+32,Pillars of the Operational Excellence Model,ركائز نموذج كفاءة للتمييز التشغيلي,Organizational Excellence Service Methodologies,"operational excellence, pillars, efficiency, performance, continuous improvement","التميز التشغيلي, الركائز, الكفاءة, الأداء, التحسين المستمر","Define key pillars  
+Align with strategy 
+ Assess current performance 
+ Implement improvement initiatives  
+Monitor and sustain performance",,,
+33,Process Optimization,تحسين إجراءات العمل ,Organizational Excellence Service Methodologies,"process optimization, efficiency, workflow improvement, cost reduction, performance","تحسين العمليات, الكفاءة, تطوير سير العمل, خفض التكاليف, الأداء","Analyze current process 
+ Identify inefficiencies  
+Redesign workflow 
+ Implement improvements  
+Monitor results",,,
+34,Process Mapping,رسم العمليات ,Organizational Excellence Service Methodologies,"process, workflow",رسم العمليات,"Map  
+Analyze  
+Improve",,,
+35,KPI Development & Monitoring,تطوير ومراقبة مؤشرات الأداء,Organizational Excellence Service Methodologies,"KPI, performance, monitoring, dashboard","مؤشرات الأداء, قياس الأداء, متابعة, لوحات التحكم","Define KPIs
+Set targets 
+Assign owners 
+Monitor 
+Improve",,,
+36,Implementation & Knowledge Transfer,التطبيق ونقل المعرفة,Organizational Excellence Service Methodologies,"implementation, knowledge transfer, handover, capability building, training","التنفيذ, نقل المعرفة, التسليم, بناء القدرات, التدريب","Develop implementation plan  
+Execute activities  
+Conduct training sessions  
+Transfer knowledge to team  
+Monitor adoption",,,
+37,Skills Matrix,مصفوفة المهارات,Organizational Excellence Service Methodologies,"skills matrix, competencies, capability mapping, workforce, assessment","مصفوفة المهارات, الجدارات, توزيع المهارات, القوى العاملة, التقييم","Identify roles  
+List required skills  
+Assess current skill levels  
+Map gaps  
+Plan development",,,
+38,Capability and Skill Development ,تطوير القدرات والمهارات ,Organizational Excellence Service Methodologies,"capability development, skills, training, upskilling, workforce development","تطوير القدرات, المهارات, التدريب, رفع المهارات, تطوير الكوادر","Assess current skills  
+Identify gaps  
+Design development programs  
+Deliver training  
+Evaluate effectiveness",,,
+39,Implementation & Knowledge Transfer,التطبيق ونقل المعرفة,Organizational Excellence Service Methodologies,"implementation, knowledge transfer, handover, capability building, training","التنفيذ, نقل المعرفة, التسليم, بناء القدرات, التدريب","Develop implementation plan  
+Execute activities  
+Conduct training sessions  
+Transfer knowledge to team  
+Monitor adoption",,,
+40,Workshop design,تصميم ورش العمل,Organizational Excellence Service Methodologies,"workshop, facilitation, design","ورش العمل, تصميم, التيسير","Define objective
+Design agenda
+Prepare materials
+Facilitate",,,
+41,Skills Matrix,مصفوفة المهارات,Organizational Excellence Service Methodologies,"skills matrix, competencies, capability mapping, workforce, assessment","مصفوفة المهارات, الجدارات, توزيع المهارات, القوى العاملة, التقييم","Identify roles  
+List required skills  
+Assess current skill levels  
+Map gaps  
+Plan development",,,
+42,Workshop Management ,إدارة ورش العمل ,Organizational Excellence Service Methodologies,"workshop management, facilitation, planning, stakeholder engagement, sessions","إدارة ورش العمل, التيسير, التخطيط, إشراك أصحاب المصلحة, الجلسات","Define objectives  
+Plan workshop  
+Prepare materials  
+Facilitate session 
+ Document outputs and follow-up",,,
+,,,,,,,,,
